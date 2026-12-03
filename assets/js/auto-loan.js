@@ -66,7 +66,7 @@
       '\nAmount financed: ' + data.financed +
       '\nTotal interest: ' + data.interest +
       '\nTerm: ' + data.months + ' months' +
-      '\nCalculated with AutoCalc Hub (https://carxab.github.io/1/)';
+      '\nCalculated with AutoCalc Hub (https://carxab.github.io/)';
   }
 
   AC.numbersFromQuery({

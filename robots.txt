@@ -5,4 +5,4 @@ Allow: /
 User-agent: Mediapartners-Google
 Allow: /
 
-Sitemap: https://carxab.github.io/1/sitemap.xml
+Sitemap: https://carxab.github.io/sitemap.xml

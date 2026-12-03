@@ -95,7 +95,7 @@
   function resultText() {
     var data = compute();
     return 'Engine displacement estimate\nDisplacement: ' + AC.fmt(data.cc, 0) + ' cc (' + AC.fmt(data.liters, 2) + ' L / ' + AC.fmt(data.ci, 1) + ' cu in)' +
-      '\nCalculated with AutoCalc Hub (https://carxab.github.io/1/)';
+      '\nCalculated with AutoCalc Hub (https://carxab.github.io/)';
   }
 
   AC.numbersFromQuery({ bore: 'bore', stroke: 'stroke', cylinders: 'cylinders', chamber: 'chamber' });

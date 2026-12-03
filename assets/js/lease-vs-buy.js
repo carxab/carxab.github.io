@@ -103,7 +103,7 @@
     return 'Lease vs. buy estimate (' + data.months + ' months)' +
       '\nNet cost to buy: ' + AC.money(data.buy) +
       '\nNet cost to lease: ' + AC.money(data.lease) +
-      '\nCalculated with AutoCalc Hub (https://carxab.github.io/1/)';
+      '\nCalculated with AutoCalc Hub (https://carxab.github.io/)';
   }
 
   AC.numbersFromQuery({

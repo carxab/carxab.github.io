@@ -188,7 +188,7 @@
     var data = compute();
     return 'Car depreciation estimate\nEstimated value after ' + data.years + ' years: ' + AC.money(data.value, 0) +
       '\nTotal depreciation: ' + AC.money(data.total, 0) +
-      '\nCalculated with AutoCalc Hub (https://carxab.github.io/1/)';
+      '\nCalculated with AutoCalc Hub (https://carxab.github.io/)';
   }
 
   AC.numbersFromQuery({

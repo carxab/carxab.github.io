@@ -2,7 +2,7 @@
 
 Статический англоязычный сайт с 8 автомобильными калькуляторами. Сайт работает без бэкенда, базы данных и платных API: весь расчёт выполняется в браузере посетителя на чистом HTML, CSS и JavaScript.
 
-**Адрес сайта после публикации:** <https://carxab.github.io/1/>
+**Адрес сайта после публикации:** <https://carxab.github.io/>
 
 ## Что уже готово
 
@@ -34,14 +34,14 @@ python -m http.server 8000
 
 ## 2. Публикация репозитория на GitHub
 
-Все файлы уже лежат в папке проекта. Если репозиторий `carxab/1` пустой, выполните из папки проекта:
+Все файлы уже лежат в папке проекта. Если репозиторий `carxab/carxab.github.io` пустой, выполните из папки проекта:
 
 ~~~bash
 git init
 git add .
 git commit -m "Initial release: AutoCalc Hub"
 git branch -M main
-git remote add origin https://github.com/carxab/1.git
+git remote add origin https://github.com/carxab/carxab.github.io.git
 git push -u origin main
 ~~~
 
@@ -55,19 +55,19 @@ git push origin main
 
 ## 3. Включить GitHub Pages
 
-1. Откройте репозиторий `carxab/1` на GitHub.
+1. Откройте репозиторий `carxab/carxab.github.io` на GitHub.
 2. Перейдите в **Settings → Pages**.
 3. В разделе **Build and deployment** выберите **Source: Deploy from a branch**.
 4. Укажите **Branch: main**, папку **/ (root)** и нажмите **Save**.
-5. Через 1–2 минуты сайт будет доступен по адресу <https://carxab.github.io/1/>.
+5. Через 1–2 минуты сайт будет доступен по адресу <https://carxab.github.io/>.
 
 Проверка: откройте главную и один калькулятор, затем проверьте страницы `privacy-policy.html` и `contact.html`. Если сайт отдаёт 404, подождите пару минут и обновите страницу.
 
-> Если позже вы подключите собственный домен, замените базовый адрес `https://carxab.github.io/1` во всех файлах (`canonical`, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`). Для этого удобно выполнить поиск по строке `carxab.github.io/1` и заменить её на новый домен.
+> Если позже вы подключите собственный домен, замените базовый адрес `https://carxab.github.io` во всех файлах (`canonical`, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`). Для этого удобно выполнить поиск по строке `carxab.github.io` и заменить её на новый домен.
 
 ## 4. Google Search Console
 
-1. Откройте <https://search.google.com/search-console/> и добавьте свойство **URL prefix**: `https://carxab.github.io/1/`.
+1. Откройте <https://search.google.com/search-console/> и добавьте свойство **URL prefix**: `https://carxab.github.io/`.
 2. Подтвердите права через **HTML tag**. Вставьте выданный Google тег в `<head>` каждой страницы — в шаблоне уже оставлено место с комментарием `<!-- Google Search Console: paste the HTML verification tag here ... -->`. Тег нужно вставить на главную и на все страницы сайта, затем нажать **Verify**.
 3. После подтверждения откройте **Sitemaps**, введите `sitemap.xml` и отправьте.
 4. Через несколько дней проверьте **Pages** и **Coverage**, чтобы убедиться, что все 13 страниц проиндексированы.

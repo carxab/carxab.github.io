@@ -107,7 +107,7 @@
       '\nDistance: ' + data.distance +
       '\nCost per unit: ' + data.perUnit +
       '\nPassengers: ' + data.passengers +
-      '\nCalculated with AutoCalc Hub (https://carxab.github.io/1/)';
+      '\nCalculated with AutoCalc Hub (https://carxab.github.io/)';
   }
 
   // Load shared values, then convert defaults if the visitor prefers metric.

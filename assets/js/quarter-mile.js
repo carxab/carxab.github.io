@@ -88,7 +88,7 @@
     return 'Quarter mile estimate\n1/4 mile ET: ' + AC.fmt(data.quarter, 2) + ' s' +
       '\nTrap speed: ' + AC.fmt(data.trap, 1) + ' mph' +
       '\n0-60 mph: ' + AC.fmt(data.zero, 2) + ' s' +
-      '\nCalculated with AutoCalc Hub (https://carxab.github.io/1/)';
+      '\nCalculated with AutoCalc Hub (https://carxab.github.io/)';
   }
 
   AC.numbersFromQuery({ weight: 'weight', horsepower: 'horsepower' });

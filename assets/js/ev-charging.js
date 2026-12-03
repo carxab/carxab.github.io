@@ -122,7 +122,7 @@
     return 'EV charging vs gasoline\nEV fuel cost per year: ' + AC.money(data.ev) +
       '\nGasoline cost per year: ' + AC.money(data.gas) +
       '\nEstimated annual savings: ' + AC.money(data.savings) +
-      '\nCalculated with AutoCalc Hub (https://carxab.github.io/1/)';
+      '\nCalculated with AutoCalc Hub (https://carxab.github.io/)';
   }
 
   AC.numbersFromQuery({

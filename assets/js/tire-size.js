@@ -162,7 +162,7 @@
     return 'Tire size comparison\nCurrent: ' + data.current + '\nNew: ' + data.next +
       '\nNew overall diameter: ' + data.diameter +
       '\nSpeedometer error at 60 mph: ' + data.error +
-      '\nCalculated with AutoCalc Hub (https://carxab.github.io/1/)';
+      '\nCalculated with AutoCalc Hub (https://carxab.github.io/)';
   }
 
   AC.numbersFromQuery({ cw: 'cw', ca: 'ca', cr: 'cr', nw: 'nw', na: 'na', nr: 'nr' });
