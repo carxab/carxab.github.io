@@ -62,13 +62,16 @@
   function chart(points, price) {
     var holder = $('#depChart');
     if (!holder) { return; }
+    // A narrower plot on phones keeps the axis text readable instead of
+    // shrinking it to a few pixels.
+    var narrow = holder.clientWidth > 0 && holder.clientWidth < 460;
     var years = points.length - 1;
-    var width = 640;
-    var height = 280;
-    var left = 48;
-    var right = 16;
+    var width = narrow ? 340 : 640;
+    var height = narrow ? 280 : 310;
+    var left = narrow ? 56 : 62;
+    var right = 14;
     var top = 16;
-    var bottom = 36;
+    var bottom = 46;
     var plotW = width - left - right;
     var plotH = height - top - bottom;
     var maxValue = Math.max(price, 1);
@@ -100,11 +103,11 @@
     svg += '<path class="chart-area" d="' + areaPath + '"></path>';
     svg += '<path class="chart-line" d="' + linePath.trim() + '"></path>';
 
-    var labelStep = Math.max(1, Math.ceil(years / 7));
+    var labelStep = Math.max(1, Math.ceil(years / (narrow ? 4 : 7)));
     points.forEach(function (point, index) {
-      svg += '<circle class="chart-dot" cx="' + px(index).toFixed(1) + '" cy="' + py(point.value).toFixed(1) + '" r="3.5"><title>Year ' + index + ': ' + AC.money(point.value) + '</title></circle>';
+      svg += '<circle class="chart-dot" cx="' + px(index).toFixed(1) + '" cy="' + py(point.value).toFixed(1) + '" r="4"><title>Year ' + index + ': ' + AC.money(point.value) + '</title></circle>';
       if (index % labelStep === 0 || index === years) {
-        svg += '<text class="chart-axis" x="' + px(index).toFixed(1) + '" y="' + (height - 12) + '" text-anchor="middle">Yr ' + index + '</text>';
+        svg += '<text class="chart-axis" x="' + px(index).toFixed(1) + '" y="' + (height - 14) + '" text-anchor="middle">Yr ' + index + '</text>';
       }
     });
 
@@ -120,7 +123,7 @@
       if (index === 0) { return; }
       var lost = price - point.value;
       var retained = price > 0 ? (point.value / price) * 100 : 0;
-      rows += '<tr><td>Year ' + index + '</td><td>' + AC.money(point.value, 0) + '</td>' +
+      rows += '<tr><td>' + index + '</td><td>' + AC.money(point.value, 0) + '</td>' +
         '<td>' + AC.money(lost, 0) + '</td><td>' + AC.fmt(retained, 1) + '%</td></tr>';
     });
     body.innerHTML = rows;
@@ -197,6 +200,12 @@
 
   applyLabels(unit);
   AC.bind('depreciationForm', compute);
+
+  var resizeTimer;
+  window.addEventListener('resize', function () {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(compute, 150);
+  });
 
   AC.onUnitChange(function (next) {
     if (next === unit) { return; }

@@ -30,38 +30,53 @@
     var holder = $('#wheelDiagram');
     if (!holder) { return; }
 
+    // Side-by-side wheels on wide screens, stacked wheels on phones so the
+    // labels stay legible instead of shrinking below 5px.
+    var wide = holder.clientWidth >= 460;
+    var width = wide ? 640 : 320;
+    var height = wide ? 260 : 420;
+    var maxR = wide ? 86 : 66;
     var maxDiameter = Math.max(current.diameter, next.diameter, 1);
-    var unitScale = 100 / maxDiameter; // max tire radius = 100px
-    var oldR = current.diameter * unitScale;
-    var newR = next.diameter * unitScale;
-    var oldRim = (current.rim * 25.4) * unitScale;
-    var newRim = (next.rim * 25.4) * unitScale;
-    var oldThickness = oldR - oldRim;
-    var newThickness = newR - newRim;
+    var unitScale = maxR / (maxDiameter / 2);
 
-    var svg = '<svg viewBox="0 0 640 250" role="img" aria-label="Side-by-side tire diameter comparison for ' +
-      wheelName(current) + ' and ' + wheelName(next) + '">' +
-      '<g class="wheel-old" transform="translate(160,120)">' +
-      '<circle class="wheel-tire" cx="0" cy="0" r="' + ((oldR + oldRim) / 2).toFixed(1) +
-      '" stroke-width="' + Math.max(oldThickness, 1).toFixed(1) + '"></circle>' +
-      '<circle class="wheel-rim" cx="0" cy="0" r="' + oldRim.toFixed(1) + '"></circle>' +
-      '<circle cx="0" cy="0" r="' + (oldRim * 0.28).toFixed(1) + '" fill="var(--surface-3)"></circle>' +
-      '<line x1="0" y1="0" x2="' + (oldR * 0.7).toFixed(1) + '" y2="0" stroke="var(--border-strong)" stroke-width="2"></line>' +
-      '</g>' +
-      '<g class="wheel-new" transform="translate(480,120)">' +
-      '<circle class="wheel-tire" cx="0" cy="0" r="' + ((newR + newRim) / 2).toFixed(1) +
-      '" stroke-width="' + Math.max(newThickness, 1).toFixed(1) + '"></circle>' +
-      '<circle class="wheel-rim" cx="0" cy="0" r="' + newRim.toFixed(1) + '"></circle>' +
-      '<circle cx="0" cy="0" r="' + (newRim * 0.28).toFixed(1) + '" fill="var(--surface-3)"></circle>' +
-      '<line x1="0" y1="0" x2="' + (newR * 0.7).toFixed(1) + '" y2="0" stroke="var(--border-strong)" stroke-width="2"></line>' +
-      '</g>' +
-      '<text class="wheel-label" x="160" y="238" text-anchor="middle">Current ' + wheelName(current) + '</text>' +
-      '<text class="wheel-sub" x="160" y="18" text-anchor="middle">' + AC.fmt(current.diameter / 25.4, 2) + ' in dia.</text>' +
-      '<text class="wheel-label" x="480" y="238" text-anchor="middle">New ' + wheelName(next) + '</text>' +
-      '<text class="wheel-sub" x="480" y="18" text-anchor="middle">' + AC.fmt(next.diameter / 25.4, 2) + ' in dia.</text>' +
-      '<text class="wheel-caption" x="320" y="132" text-anchor="middle">' +
-      (next.diameter >= current.diameter ? '▲' : '▼') + '</text>' +
-      '</svg>';
+    function wheel(cx, cy, tire, fresh) {
+      var radius = (tire.diameter / 2) * unitScale;
+      var rim = (tire.rim * 25.4 / 2) * unitScale;
+      return '<g class="' + (fresh ? 'wheel-new' : 'wheel-old') + '" transform="translate(' + cx + ' ' + cy + ')">' +
+        '<circle class="wheel-tire" cx="0" cy="0" r="' + ((radius + rim) / 2).toFixed(1) +
+        '" stroke-width="' + Math.max(radius - rim, 1.5).toFixed(1) + '"></circle>' +
+        '<circle class="wheel-rim" cx="0" cy="0" r="' + rim.toFixed(1) + '"></circle>' +
+        '<circle cx="0" cy="0" r="' + (rim * 0.28).toFixed(1) + '" fill="var(--surface-3)"></circle>' +
+        '<line x1="0" y1="0" x2="' + (radius * 0.7).toFixed(1) + '" y2="0" stroke="var(--border-strong)" stroke-width="2"></line>' +
+        '</g>';
+    }
+
+    function label(x, y, text, cls) {
+      return '<text class="' + cls + '" x="' + x + '" y="' + y + '" text-anchor="middle">' + text + '</text>';
+    }
+
+    var svg = '<svg viewBox="0 0 ' + width + ' ' + height +
+      '" role="img" aria-label="Tire diameter comparison for ' +
+      wheelName(current) + ' and ' + wheelName(next) + '">';
+
+    if (wide) {
+      svg += label(160, 22, 'Current ' + wheelName(current), 'wheel-label');
+      svg += label(160, 244, AC.fmt(current.diameter / 25.4, 2) + ' in dia.', 'wheel-sub');
+      svg += wheel(160, 130, current, false);
+      svg += label(480, 22, 'New ' + wheelName(next), 'wheel-label');
+      svg += label(480, 244, AC.fmt(next.diameter / 25.4, 2) + ' in dia.', 'wheel-sub');
+      svg += wheel(480, 130, next, true);
+      svg += label(320, 138, next.diameter >= current.diameter ? '▲' : '▼', 'wheel-caption');
+    } else {
+      svg += label(160, 20, 'Current ' + wheelName(current), 'wheel-label');
+      svg += wheel(160, 104, current, false);
+      svg += label(160, 194, AC.fmt(current.diameter / 25.4, 2) + ' in dia.', 'wheel-sub');
+      svg += label(160, 232, 'New ' + wheelName(next), 'wheel-label');
+      svg += wheel(160, 316, next, true);
+      svg += label(160, 406, AC.fmt(next.diameter / 25.4, 2) + ' in dia.', 'wheel-sub');
+    }
+
+    svg += '</svg>';
     holder.innerHTML = svg;
   }
 
@@ -150,6 +165,12 @@
 
   AC.numbersFromQuery({ cw: 'cw', ca: 'ca', cr: 'cr', nw: 'nw', na: 'na', nr: 'nr' });
   AC.bind('tireForm', compute);
+
+  var resizeTimer;
+  window.addEventListener('resize', function () {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(compute, 150);
+  });
 
   $('#copyTire').addEventListener('click', function () { AC.copyText(resultText()); });
   $('#shareTire').addEventListener('click', function () { AC.shareLink(shareData || {}); });
