@@ -31,8 +31,10 @@
     if (!holder) { return; }
 
     // Side-by-side wheels on wide screens, stacked wheels on phones so the
-    // labels stay legible instead of shrinking below 5px.
-    var wide = holder.clientWidth >= 460;
+    // labels stay legible instead of shrinking below 5px. The viewport width
+    // is used instead of reading the element width, which would force a
+    // synchronous layout on first paint.
+    var wide = window.innerWidth >= 1050;
     var width = wide ? 640 : 320;
     var height = wide ? 260 : 420;
     var maxR = wide ? 86 : 66;

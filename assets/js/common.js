@@ -137,20 +137,29 @@
     return isFinite(parsed) ? parsed : 0;
   }
 
+  // Cache one formatter per digit count: building a NumberFormat on every
+  // result row is noticeably slow on low-end phones.
+  var numberFormats = {};
+
+  function numberFormat(digits) {
+    if (!numberFormats[digits]) {
+      numberFormats[digits] = new Intl.NumberFormat('en-US', {
+        minimumFractionDigits: digits,
+        maximumFractionDigits: digits
+      });
+    }
+    return numberFormats[digits];
+  }
+
   function fmt(value, digits) {
     if (!isFinite(value)) { return '—'; }
-    var d = typeof digits === 'number' ? digits : 2;
-    return Number(value).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+    return numberFormat(typeof digits === 'number' ? digits : 2).format(value);
   }
 
   function money(value, digits) {
     if (!isFinite(value)) { return '—'; }
     var d = typeof digits === 'number' ? digits : 2;
-    var sign = value < 0 ? '-' : '';
-    return sign + '$' + Math.abs(value).toLocaleString('en-US', {
-      minimumFractionDigits: d,
-      maximumFractionDigits: d
-    });
+    return (value < 0 ? '-$' : '$') + numberFormat(d).format(Math.abs(value));
   }
 
   function pct(value, digits) {

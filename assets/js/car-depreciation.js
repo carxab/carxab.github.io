@@ -63,8 +63,10 @@
     var holder = $('#depChart');
     if (!holder) { return; }
     // A narrower plot on phones keeps the axis text readable instead of
-    // shrinking it to a few pixels.
-    var narrow = holder.clientWidth > 0 && holder.clientWidth < 460;
+    // shrinking it to a few pixels. The viewport width is used instead of
+    // reading the element width, which would force a synchronous layout on
+    // first paint.
+    var narrow = window.innerWidth < 1000;
     var years = points.length - 1;
     var width = narrow ? 340 : 640;
     var height = narrow ? 280 : 310;
