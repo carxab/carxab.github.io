@@ -166,9 +166,7 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
   top: 0;
   z-index: 60;
   border-bottom: 1px solid var(--border);
-  background: color-mix(in srgb, var(--surface) 92%, transparent);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: var(--surface);
 }
 
 .header-inner {
