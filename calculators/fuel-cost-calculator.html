@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuel Cost Calculator – Trip Cost &amp; Split the Bill</title>
+<meta name="description" content="Estimate fuel for any trip in miles or kilometers, split the cost between passengers, and see the cost per mile. Free and instant, no sign-up.">
+<link rel="canonical" href="https://carxab.github.io/1/calculators/fuel-cost-calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="AutoCalc Hub">
+<meta name="theme-color" content="#e94f10">
+<meta property="og:site_name" content="AutoCalc Hub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fuel Cost Calculator – Trip Cost &amp; Split the Bill">
+<meta property="og:description" content="Estimate fuel for any trip in miles or kilometers, split the cost between passengers, and see the cost per mile. Free and instant, no sign-up.">
+<meta property="og:url" content="https://carxab.github.io/1/calculators/fuel-cost-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Fuel Cost Calculator – Trip Cost &amp; Split the Bill">
+<meta name="twitter:description" content="Estimate fuel for any trip in miles or kilometers, split the cost between passengers, and see the cost per mile. Free and instant, no sign-up.">
+<!-- Google Search Console: paste the HTML verification tag here after adding the property. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e94f10'/%3E%3Cpath d='M12 43a20 20 0 1 1 40 0' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 43l11-15' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='43' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('ach-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Fuel Cost & Trip Calculator","url":"https://carxab.github.io/1/calculators/fuel-cost-calculator.html","description":"Estimate fuel for any trip in miles or kilometers, split the cost between passengers, and see the cost per mile. Free and instant, no sign-up.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"AutoCalc Hub","url":"https://carxab.github.io/1/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://carxab.github.io/1/"},{"@type":"ListItem","position":2,"name":"Auto calculators","item":"https://carxab.github.io/1/#calculators"},{"@type":"ListItem","position":3,"name":"Fuel Cost & Trip Calculator","item":"https://carxab.github.io/1/calculators/fuel-cost-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate the fuel cost for a road trip?","acceptedAnswer":{"@type":"Answer","text":"Multiply the trip distance by the fuel your car uses per unit of distance, then multiply by the fuel price. In US units, divide miles by MPG to get gallons and multiply by the price per gallon. In metric, multiply kilometers by liters per 100 km, divide by 100, then multiply by the price per liter."}},{"@type":"Question","name":"Should I use city or highway MPG?","acceptedAnswer":{"@type":"Answer","text":"Use a combined figure that matches the trip. For long highway drives, a real-world highway number is closer; for commuting, use combined or city economy. Subtract 10 to 15 percent from the EPA highway rating to allow for speed, load and air conditioning."}},{"@type":"Question","name":"Does the calculator include a return trip?","acceptedAnswer":{"@type":"Answer","text":"It can. Tick the round-trip box and the distance is doubled before the fuel and cost are calculated. You can also enter the total distance yourself and leave the box unticked."}},{"@type":"Question","name":"Why is my real fuel cost higher than the estimate?","acceptedAnswer":{"@type":"Answer","text":"Fuel economy falls with speeds above 65 mph, cold weather, winter fuel blends, under-inflated tires, roof racks, air conditioning and extra cargo. Idling and stop-and-go traffic add fuel use that a steady-speed estimate cannot capture."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="../index.html">All calculators</a><a href="../calculators/fuel-cost-calculator.html" aria-current="page">Fuel cost</a><a href="../calculators/auto-loan-calculator.html">Auto loan</a><a href="../calculators/tire-size-calculator.html">Tire size</a><a href="../calculators/car-depreciation-calculator.html">Depreciation</a></nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M4.5 4.5l1.4 1.4M18.1 18.1l1.4 1.4M2.5 12h2M19.5 12h2M4.5 19.5l1.4-1.4M18.1 5.9l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../index.html#calculators">Calculators</a></li>
+    <li aria-current="page">Fuel Cost & Trip Calculator</li>
+  </ol></nav>
+  <header class="page-head">
+    <p class="eyebrow">Free auto calculator</p>
+    <h1>Fuel Cost & Trip Calculator</h1>
+    <p class="lead">Estimate the fuel bill for a trip, split it fairly between passengers, and see what every mile really costs — in US or metric units.</p>
+  </header>
+  <div class="ad-slot" data-slot="top-banner" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="calc-panel" aria-label="Fuel Cost & Trip Calculator">
+<form id="fuelForm" class="calc-form" novalidate>
+  <fieldset>
+    <legend>Your trip</legend>
+    <div class="unit-row">
+      <span class="unit-label">Units</span>
+      <div class="segmented" data-unit-group role="group" aria-label="Measurement system">
+        <button type="button" data-unit="us" aria-pressed="true">US</button>
+        <button type="button" data-unit="metric" aria-pressed="false">Metric</button>
+      </div>
+    </div>
+    <div class="field">
+      <label for="distance" id="distanceLabel">Trip distance (miles)</label>
+      <div class="input-wrap"><input id="distance" name="distance" type="number" inputmode="decimal" min="0" step="1" value="350"><span class="unit" id="distanceUnit">mi</span></div>
+    </div>
+    <label class="check"><input id="roundtrip" name="roundtrip" type="checkbox"> Round trip (double the distance)</label>
+    <div class="field-row">
+      <div class="field">
+        <label for="economy" id="economyLabel">Fuel economy (MPG)</label>
+        <div class="input-wrap"><input id="economy" name="economy" type="number" inputmode="decimal" min="1" step="0.1" value="28"><span class="unit" id="economyUnit">MPG</span></div>
+      </div>
+      <div class="field">
+        <label for="price" id="priceLabel">Fuel price ($ per gallon)</label>
+        <div class="input-wrap"><input id="price" name="price" type="number" inputmode="decimal" min="0" step="0.01" value="3.60"><span class="unit" id="priceUnit">$/gal</span></div>
+      </div>
+    </div>
+    <div class="field">
+      <label for="pax">People splitting the cost</label>
+      <input id="pax" name="pax" type="number" inputmode="numeric" min="1" max="99" step="1" value="2">
+    </div>
+    <div class="actions"><button type="reset" class="btn btn-ghost btn-sm">Reset to example</button></div>
+  </fieldset>
+</form>
+<div class="results" aria-live="polite">
+  <p class="result-label">Estimated fuel cost</p>
+  <p class="result-value" id="fuelCost">&mdash;</p>
+  <p class="result-sub" id="fuelSummary">Enter your trip details to see an estimate.</p>
+  <div class="result-rows">
+    <div class="result-row"><span class="k">Fuel needed</span><span class="v" id="fuelNeeded">&mdash;</span></div>
+    <div class="result-row"><span class="k">Cost per mile or km</span><span class="v" id="fuelPerUnit">&mdash;</span></div>
+    <div class="result-row"><span class="k">Cost per passenger</span><span class="v" id="fuelPerPax">&mdash;</span></div>
+    <div class="result-row"><span class="k">Cost per 100 miles or km</span><span class="v" id="fuelPer100">&mdash;</span></div>
+  </div>
+  <div class="actions">
+    <button type="button" class="btn btn-primary btn-sm" id="copyFuel">Copy Result</button>
+    <button type="button" class="btn btn-sm" id="shareFuel">Share Link with Values</button>
+  </div>
+  <p class="note"><strong>Assumption:</strong> steady driving at the fuel economy you enter. Headwinds, traffic, air conditioning, roof racks and extra load can all raise the real cost.</p>
+</div>
+  </section>
+  <div class="ad-slot" data-slot="in-content" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <div class="content-grid">
+    <article class="prose">
+<h2>How to Use This Calculator</h2>
+<p>Start by choosing US or Metric at the top of the form. Enter the one-way distance of your trip, then tick the round-trip box if you are coming back the same way. Next, enter the fuel economy your car actually achieves rather than the window-sticker figure, because real-world economy is usually lower. Add the current price per gallon or per liter, and finish with the number of people who will share the cost. Every result recalculates as you type, so you can try a different route or a different car without reloading the page.</p>
+
+<h2>Formula &amp; Calculation Method</h2>
+<p>The US version converts distance into gallons, then multiplies that fuel volume by the price per gallon:</p>
+<span class="formula">gallons = distance &divide; MPG
+fuel cost = gallons &times; price per gallon
+cost per passenger = fuel cost &divide; passengers</span>
+<p>The metric version works from liters per 100 kilometers, which is the standard economy figure in Europe, Canada, the UK and most of the rest of the world:</p>
+<span class="formula">liters = distance &times; (L/100 km &divide; 100)
+fuel cost = liters &times; price per liter</span>
+<p>Cost per mile or kilometer is simply the total fuel cost divided by the total distance, including both directions on a round trip. That number is useful when you want to compare a daily commute with a weekend drive on the same basis.</p>
+
+<h2>Practical Example</h2>
+<p>A 350-mile trip in a car that returns 28 MPG uses 12.5 gallons. At $3.60 per gallon, the fuel costs $45.00, or about 12.9 cents per mile. Split between two people, each pays $22.50. The same trip in a 45 MPG hybrid needs only 7.8 gallons, so it costs $28.00 &mdash; a saving of $17.00 before you consider tolls or parking.</p>
+<p>For a European equivalent, a 560-kilometer drive at 8.4 L/100 km uses 47.0 liters, which costs $44.65 at $0.95 per liter. That is roughly 8.0 cents per kilometer. The metric and US examples describe almost the same trip, which is a useful check that the unit switch is working as expected.</p>
+
+<h2>What Changes the Real Number</h2>
+<p>Official economy ratings come from a laboratory test cycle, not from your commute. Sustained speeds above 65 mph, cold starts, winter fuel blends, under-inflated tires, roof racks and a fully loaded car can each reduce economy by a meaningful margin. Mountain grades and stop-and-go traffic hurt consumption in different ways. For a long trip, many drivers get a better estimate by subtracting 10 to 15 percent from the EPA highway rating before entering it here.</p>
+    </article>
+    <aside class="sidebar">
+      <div class="side-card">
+        <h2>Related auto calculators</h2>
+        <ul><li><a href="../calculators/auto-loan-calculator.html">Auto Loan & Monthly Car Payment Calculator</a></li><li><a href="../calculators/ev-charging-calculator.html">EV Charging Cost & Gas Savings Calculator</a></li><li><a href="../calculators/car-depreciation-calculator.html">Car Depreciation Calculator</a></li></ul>
+      </div>
+      <div class="ad-slot" data-slot="sidebar" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+    </aside>
+  </div>
+  <section class="faq" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">Frequently asked questions</h2>
+<details><summary>How do I calculate the fuel cost for a road trip?</summary><div class="faq-answer"><p>Multiply the trip distance by the fuel your car uses per unit of distance, then multiply by the fuel price. In US units, divide miles by MPG to get gallons and multiply by the price per gallon. In metric, multiply kilometers by liters per 100 km, divide by 100, then multiply by the price per liter.</p></div></details><details><summary>Should I use city or highway MPG?</summary><div class="faq-answer"><p>Use a combined figure that matches the trip. For long highway drives, a real-world highway number is closer; for commuting, use combined or city economy. Subtract 10 to 15 percent from the EPA highway rating to allow for speed, load and air conditioning.</p></div></details><details><summary>Does the calculator include a return trip?</summary><div class="faq-answer"><p>It can. Tick the round-trip box and the distance is doubled before the fuel and cost are calculated. You can also enter the total distance yourself and leave the box unticked.</p></div></details><details><summary>Why is my real fuel cost higher than the estimate?</summary><div class="faq-answer"><p>Fuel economy falls with speeds above 65 mph, cold weather, winter fuel blends, under-inflated tires, roof racks, air conditioning and extra cargo. Idling and stop-and-go traffic add fuel use that a steady-speed estimate cannot capture.</p></div></details>
+  </section>
+  <div class="ad-slot" data-slot="bottom" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="related" aria-labelledby="relatedTitle">
+    <h2 id="relatedTitle">Related Auto Calculators</h2>
+    <div class="related-grid"><a class="related-card" href="../calculators/auto-loan-calculator.html"><strong>Auto Loan & Monthly Car Payment Calculator</strong><span>Turn a sticker price into a real monthly payment and interest total.</span></a><a class="related-card" href="../calculators/ev-charging-calculator.html"><strong>EV Charging Cost & Gas Savings Calculator</strong><span>See whether charging really costs less than gasoline.</span></a><a class="related-card" href="../calculators/car-depreciation-calculator.html"><strong>Car Depreciation Calculator</strong><span>See how much value your car loses each year, including mileage.</span></a></div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+        <p>Independent, browser-based car and auto calculators for drivers in the United States, Canada, the United Kingdom and beyond. No accounts, no data collection from your inputs.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Running costs</h2>
+        <ul>
+          <li><a href="../calculators/fuel-cost-calculator.html">Fuel cost calculator</a></li>
+          <li><a href="../calculators/ev-charging-calculator.html">EV charging cost</a></li>
+          <li><a href="../calculators/car-depreciation-calculator.html">Car depreciation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Buying &amp; ownership</h2>
+        <ul>
+          <li><a href="../calculators/auto-loan-calculator.html">Auto loan payment</a></li>
+          <li><a href="../calculators/lease-vs-buy-calculator.html">Lease vs. buy</a></li>
+          <li><a href="../calculators/tire-size-calculator.html">Tire size comparison</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Performance &amp; engine</h2>
+        <ul>
+          <li><a href="../calculators/quarter-mile-calculator.html">0-60 &amp; quarter mile</a></li>
+          <li><a href="../calculators/engine-displacement-calculator.html">Engine displacement</a></li>
+          <li><a href="../about.html">About</a> · <a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> AutoCalc Hub. Estimates only &mdash; not financial advice.</p>
+      <p><a href="../privacy-policy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-reset>Cookie settings</button></p>
+    </div>
+  </div>
+</footer>
+<div class="cookie-banner" data-cookie-banner hidden role="region" aria-label="Cookie consent">
+  <h2>Cookies and ads</h2>
+  <p>We use local storage to remember your units and theme. With your consent, Google AdSense may also use cookies to show and measure ads. Read our <a href="../privacy-policy.html">Privacy Policy</a> for details.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-cookie-action="accepted">Accept all</button>
+    <button type="button" class="btn btn-sm" data-cookie-action="essential">Essential only</button>
+  </div>
+</div>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/fuel-cost.js" defer></script>
+</body>
+</html>

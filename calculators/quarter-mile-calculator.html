@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0-60 &amp; Quarter Mile Time Calculator</title>
+<meta name="description" content="Estimate 0-60 mph, quarter-mile ET and trap speed from vehicle weight and horsepower, with drivetrain adjustments.">
+<link rel="canonical" href="https://carxab.github.io/1/calculators/quarter-mile-calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="AutoCalc Hub">
+<meta name="theme-color" content="#e94f10">
+<meta property="og:site_name" content="AutoCalc Hub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="0-60 &amp; Quarter Mile Time Calculator">
+<meta property="og:description" content="Estimate 0-60 mph, quarter-mile ET and trap speed from vehicle weight and horsepower, with drivetrain adjustments.">
+<meta property="og:url" content="https://carxab.github.io/1/calculators/quarter-mile-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="0-60 &amp; Quarter Mile Time Calculator">
+<meta name="twitter:description" content="Estimate 0-60 mph, quarter-mile ET and trap speed from vehicle weight and horsepower, with drivetrain adjustments.">
+<!-- Google Search Console: paste the HTML verification tag here after adding the property. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e94f10'/%3E%3Cpath d='M12 43a20 20 0 1 1 40 0' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 43l11-15' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='43' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('ach-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"0-60 MPH & Quarter Mile Time Calculator","url":"https://carxab.github.io/1/calculators/quarter-mile-calculator.html","description":"Estimate 0-60 mph, quarter-mile ET and trap speed from vehicle weight and horsepower, with drivetrain adjustments.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"AutoCalc Hub","url":"https://carxab.github.io/1/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://carxab.github.io/1/"},{"@type":"ListItem","position":2,"name":"Auto calculators","item":"https://carxab.github.io/1/#calculators"},{"@type":"ListItem","position":3,"name":"0-60 MPH & Quarter Mile Time Calculator","item":"https://carxab.github.io/1/calculators/quarter-mile-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How accurate is the quarter-mile estimate?","acceptedAnswer":{"@type":"Answer","text":"It is a rough estimate based on weight and power. Traction, gearing, tires, launch technique, altitude and weather can move real times by several tenths of a second. Use it to compare builds, not to predict a precise run."}},{"@type":"Question","name":"Should I enter crank or wheel horsepower?","acceptedAnswer":{"@type":"Answer","text":"Enter the horsepower your car actually produces at the crank, as quoted by the manufacturer or a dyno. Wheel horsepower measured on a chassis dyno is lower because of drivetrain losses."}},{"@type":"Question","name":"Why does drivetrain matter?","acceptedAnswer":{"@type":"Answer","text":"All-wheel drive can put power down with less wheel spin, while front-wheel drive often struggles for traction at launch. The calculator applies a small adjustment for each layout, but tires and surface still matter."}},{"@type":"Question","name":"What is trap speed?","acceptedAnswer":{"@type":"Answer","text":"Trap speed is the speed measured at the end of the quarter mile. It reflects power-to-weight more reliably than elapsed time because it is less sensitive to a perfect launch."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="../index.html">All calculators</a><a href="../calculators/fuel-cost-calculator.html">Fuel cost</a><a href="../calculators/auto-loan-calculator.html">Auto loan</a><a href="../calculators/tire-size-calculator.html">Tire size</a><a href="../calculators/car-depreciation-calculator.html">Depreciation</a></nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M4.5 4.5l1.4 1.4M18.1 18.1l1.4 1.4M2.5 12h2M19.5 12h2M4.5 19.5l1.4-1.4M18.1 5.9l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../index.html#calculators">Calculators</a></li>
+    <li aria-current="page">0-60 MPH & Quarter Mile Time Calculator</li>
+  </ol></nav>
+  <header class="page-head">
+    <p class="eyebrow">Free auto calculator</p>
+    <h1>0-60 MPH & Quarter Mile Time Calculator</h1>
+    <p class="lead">Turn weight and horsepower into an estimated 0-60 time, quarter-mile elapsed time and trap speed — with a realistic reality check.</p>
+  </header>
+  <div class="ad-slot" data-slot="top-banner" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="calc-panel" aria-label="0-60 MPH & Quarter Mile Time Calculator">
+<form id="quarterForm" class="calc-form" novalidate>
+  <fieldset>
+    <legend>Vehicle and drivetrain</legend>
+    <div class="unit-row">
+      <span class="unit-label">Units</span>
+      <div class="segmented" data-unit-group role="group" aria-label="Measurement system">
+        <button type="button" data-unit="us" aria-pressed="true">US</button>
+        <button type="button" data-unit="metric" aria-pressed="false">Metric</button>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="weight" id="weightLabel">Vehicle weight (lb)</label>
+        <div class="input-wrap"><input id="weight" name="weight" type="number" inputmode="numeric" min="500" step="50" value="3600"><span class="unit" id="weightUnit">lb</span></div>
+      </div>
+      <div class="field">
+        <label for="horsepower">Engine horsepower (HP)</label>
+        <div class="input-wrap"><input id="horsepower" name="horsepower" type="number" inputmode="numeric" min="20" step="10" value="400"><span class="unit">hp</span></div>
+      </div>
+    </div>
+    <div class="field">
+      <label for="drivetrain">Drivetrain</label>
+      <select id="drivetrain" name="drivetrain">
+        <option value="rwd" selected>Rear-wheel drive (RWD)</option>
+        <option value="fwd">Front-wheel drive (FWD)</option>
+        <option value="awd">All-wheel drive (AWD)</option>
+      </select>
+    </div>
+    <div class="actions"><button type="reset" class="btn btn-ghost btn-sm">Reset to example</button></div>
+  </fieldset>
+</form>
+<div class="results" aria-live="polite">
+  <p class="result-label">Estimated quarter mile time</p>
+  <p class="result-value" id="quarterET">&mdash;</p>
+  <p class="result-sub" id="trapSub">Enter weight and horsepower to estimate a run.</p>
+  <div class="result-rows">
+    <div class="result-row"><span class="k">Trap speed</span><span class="v" id="trapSpeed">&mdash;</span></div>
+    <div class="result-row"><span class="k">0-60 mph</span><span class="v" id="zeroSixty">&mdash;</span></div>
+    <div class="result-row"><span class="k">1/8 mile</span><span class="v" id="eighthET">&mdash;</span></div>
+    <div class="result-row"><span class="k">Power-to-weight</span><span class="v" id="powerToWeight">&mdash;</span></div>
+  </div>
+  <div id="quarterVerdict" class="verdict"></div>
+  <div class="actions">
+    <button type="button" class="btn btn-primary btn-sm" id="copyQuarter">Copy Result</button>
+    <button type="button" class="btn btn-sm" id="shareQuarter">Share Link with Values</button>
+  </div>
+  <p class="note"><strong>Estimate only:</strong> this model assumes a strong launch and good traction. Tire choice, surface, gearing, altitude and driver skill can easily change a real time by several tenths of a second.</p>
+</div>
+  </section>
+  <div class="ad-slot" data-slot="in-content" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <div class="content-grid">
+    <article class="prose">
+<h2>How to Use This Calculator</h2>
+<p>Enter the weight of the car as it would line up, including the driver and a realistic fuel load. Add the engine's crank horsepower, then choose the drivetrain. The calculator estimates the quarter-mile elapsed time, the trap speed, the 0-60 mph time and the eighth-mile time. Use the same weight and power figures when you compare two cars, and change only one variable at a time to see what actually matters.</p>
+
+<h2>Formula &amp; Calculation Method</h2>
+<p>The quarter-mile estimate uses a widely published rule of thumb that balances power against weight. The trap speed uses the inverse ratio:</p>
+<span class="formula">1/4 mile ET = 5.825 &times; (weight &divide; horsepower)<sup>1/3</sup>
+trap speed (mph) = 234 &times; (horsepower &divide; weight)<sup>1/3</sup></span>
+<p>The 0-60 estimate comes from a simple energy model: the kinetic energy at 60 mph divided by the power available, with a multiplier for real-world losses. The eighth mile is approximated as 64 percent of the quarter-mile time.</p>
+<span class="formula">0-60 = (0.5 &times; mass &times; speed<sup>2</sup>) &divide; power &times; 2.25</span>
+<p>The calculator makes small adjustments for layout: all-wheel drive usually launches harder, while front-wheel drive often loses time to wheel spin. Those adjustments are deliberately modest because tires and surface still dominate.</p>
+
+<h2>Practical Example</h2>
+<p>A 3,600-pound car with 400 horsepower has a power-to-weight ratio of 9.0 pounds per horsepower. The quarter-mile estimate is about 12.4 seconds, with a trap speed near 113 mph. The 0-60 estimate is around 4.6 seconds on all-wheel drive, and the eighth mile comes out at roughly 7.9 seconds. In metric, the same car weighs about 1,633 kilograms and produces about 298 kilowatts.</p>
+<p>A 200-horsepower version of the same car would need roughly 15.5 seconds for the quarter mile and would trap near 90 mph. That comparison shows why power-to-weight is a more useful number than horsepower alone when you are comparing different vehicles.</p>
+
+<h2>What the Estimate Cannot Know</h2>
+<p>It cannot account for a launch control system, a sticky prepped surface, a manual gearbox, altitude, air density, heat soak, drivetrain losses or aero. It also assumes the car can use all of its power without wheel spin. Treat the result as a way to compare builds, not as a prediction of an exact time slip.</p>
+    </article>
+    <aside class="sidebar">
+      <div class="side-card">
+        <h2>Related auto calculators</h2>
+        <ul><li><a href="../calculators/engine-displacement-calculator.html">Engine Displacement & Compression Ratio Calculator</a></li><li><a href="../calculators/tire-size-calculator.html">Tire Size Comparison & Speedometer Error Calculator</a></li><li><a href="../calculators/fuel-cost-calculator.html">Fuel Cost & Trip Calculator</a></li></ul>
+      </div>
+      <div class="ad-slot" data-slot="sidebar" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+    </aside>
+  </div>
+  <section class="faq" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">Frequently asked questions</h2>
+<details><summary>How accurate is the quarter-mile estimate?</summary><div class="faq-answer"><p>It is a rough estimate based on weight and power. Traction, gearing, tires, launch technique, altitude and weather can move real times by several tenths of a second. Use it to compare builds, not to predict a precise run.</p></div></details><details><summary>Should I enter crank or wheel horsepower?</summary><div class="faq-answer"><p>Enter the horsepower your car actually produces at the crank, as quoted by the manufacturer or a dyno. Wheel horsepower measured on a chassis dyno is lower because of drivetrain losses.</p></div></details><details><summary>Why does drivetrain matter?</summary><div class="faq-answer"><p>All-wheel drive can put power down with less wheel spin, while front-wheel drive often struggles for traction at launch. The calculator applies a small adjustment for each layout, but tires and surface still matter.</p></div></details><details><summary>What is trap speed?</summary><div class="faq-answer"><p>Trap speed is the speed measured at the end of the quarter mile. It reflects power-to-weight more reliably than elapsed time because it is less sensitive to a perfect launch.</p></div></details>
+  </section>
+  <div class="ad-slot" data-slot="bottom" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="related" aria-labelledby="relatedTitle">
+    <h2 id="relatedTitle">Related Auto Calculators</h2>
+    <div class="related-grid"><a class="related-card" href="../calculators/engine-displacement-calculator.html"><strong>Engine Displacement & Compression Ratio Calculator</strong><span>Displacement in cc, liters and cubic inches, plus compression ratio.</span></a><a class="related-card" href="../calculators/tire-size-calculator.html"><strong>Tire Size Comparison & Speedometer Error Calculator</strong><span>Compare diameters, clearance and speedometer error at a glance.</span></a><a class="related-card" href="../calculators/fuel-cost-calculator.html"><strong>Fuel Cost & Trip Calculator</strong><span>Fuel, mileage and a fair split for any road trip.</span></a></div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+        <p>Independent, browser-based car and auto calculators for drivers in the United States, Canada, the United Kingdom and beyond. No accounts, no data collection from your inputs.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Running costs</h2>
+        <ul>
+          <li><a href="../calculators/fuel-cost-calculator.html">Fuel cost calculator</a></li>
+          <li><a href="../calculators/ev-charging-calculator.html">EV charging cost</a></li>
+          <li><a href="../calculators/car-depreciation-calculator.html">Car depreciation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Buying &amp; ownership</h2>
+        <ul>
+          <li><a href="../calculators/auto-loan-calculator.html">Auto loan payment</a></li>
+          <li><a href="../calculators/lease-vs-buy-calculator.html">Lease vs. buy</a></li>
+          <li><a href="../calculators/tire-size-calculator.html">Tire size comparison</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Performance &amp; engine</h2>
+        <ul>
+          <li><a href="../calculators/quarter-mile-calculator.html">0-60 &amp; quarter mile</a></li>
+          <li><a href="../calculators/engine-displacement-calculator.html">Engine displacement</a></li>
+          <li><a href="../about.html">About</a> · <a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> AutoCalc Hub. Estimates only &mdash; not financial advice.</p>
+      <p><a href="../privacy-policy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-reset>Cookie settings</button></p>
+    </div>
+  </div>
+</footer>
+<div class="cookie-banner" data-cookie-banner hidden role="region" aria-label="Cookie consent">
+  <h2>Cookies and ads</h2>
+  <p>We use local storage to remember your units and theme. With your consent, Google AdSense may also use cookies to show and measure ads. Read our <a href="../privacy-policy.html">Privacy Policy</a> for details.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-cookie-action="accepted">Accept all</button>
+    <button type="button" class="btn btn-sm" data-cookie-action="essential">Essential only</button>
+  </div>
+</div>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/quarter-mile.js" defer></script>
+</body>
+</html>

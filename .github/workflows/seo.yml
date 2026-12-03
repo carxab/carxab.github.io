@@ -1,0 +1,98 @@
+name: Auto-Update Sitemap Lastmod
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.html'
+      - 'sitemap.xml'
+  workflow_dispatch: # run manually from the Actions tab
+
+permissions:
+  contents: write # allow the job to commit the refreshed sitemap.xml
+
+jobs:
+  update-sitemap:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history so each file's last commit date is available
+
+      - name: Update <lastmod> dates in sitemap.xml
+        run: |
+          python3 - << 'EOF'
+          import os
+          import re
+          import subprocess
+          from urllib.parse import urlparse
+          from datetime import datetime, timezone
+
+          sitemap_path = 'sitemap.xml'
+          if not os.path.exists(sitemap_path):
+              print('sitemap.xml not found, skipping.')
+              exit(0)
+
+          with open(sitemap_path, 'r', encoding='utf-8') as f:
+              content = f.read()
+
+          def get_git_lastmod(filepath):
+              if not os.path.exists(filepath):
+                  return None
+              res = subprocess.run(
+                  ['git', 'log', '-1', '--format=%cs', '--', filepath],
+                  capture_output=True, text=True
+              )
+              date_str = res.stdout.strip()
+              return date_str if date_str else datetime.now(timezone.utc).strftime('%Y-%m-%d')
+
+          def update_url_block(match):
+              block = match.group(0)
+              loc_match = re.search(r'<loc>(.*?)</loc>', block)
+              if not loc_match:
+                  return block
+
+              url = loc_match.group(1).strip()
+              path = urlparse(url).path.lstrip('/')
+
+              # Support both username.github.io and username.github.io/repo-name
+              repo_name = os.environ.get('GITHUB_REPOSITORY', '').split('/')[-1]
+              if repo_name and not repo_name.endswith('.github.io') and path.startswith(repo_name + '/'):
+                  path = path[len(repo_name) + 1:]
+
+              if not path or path.endswith('/'):
+                  filepath = os.path.join(path, 'index.html')
+              else:
+                  filepath = path
+
+              lastmod = get_git_lastmod(filepath)
+              if not lastmod:
+                  return block
+
+              if '<lastmod>' in block:
+                  block = re.sub(r'<lastmod>.*?</lastmod>', f'<lastmod>{lastmod}</lastmod>', block)
+              else:
+                  block = re.sub(r'(</loc>)', rf'\1\n    <lastmod>{lastmod}</lastmod>', block)
+
+              return block
+
+          updated_content = re.sub(r'<url>.*?</url>', update_url_block, content, flags=re.DOTALL)
+
+          if updated_content != content:
+              with open(sitemap_path, 'w', encoding='utf-8') as f:
+                  f.write(updated_content)
+              print('sitemap.xml lastmod dates updated.')
+          else:
+              print('No date changes needed.')
+          EOF
+
+      - name: Commit and push updated sitemap.xml
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add sitemap.xml
+          git diff --staged --quiet || git commit -m "chore(seo): auto-update sitemap.xml lastmod dates"
+          git push

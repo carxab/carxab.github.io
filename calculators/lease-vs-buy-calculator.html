@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lease vs Buy Car Calculator – True Cost</title>
+<meta name="description" content="Compare leasing and buying a car over the same period, including resale value, loan balance and equity. See which option really costs less.">
+<link rel="canonical" href="https://carxab.github.io/1/calculators/lease-vs-buy-calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="AutoCalc Hub">
+<meta name="theme-color" content="#e94f10">
+<meta property="og:site_name" content="AutoCalc Hub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lease vs Buy Car Calculator – True Cost">
+<meta property="og:description" content="Compare leasing and buying a car over the same period, including resale value, loan balance and equity. See which option really costs less.">
+<meta property="og:url" content="https://carxab.github.io/1/calculators/lease-vs-buy-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lease vs Buy Car Calculator – True Cost">
+<meta name="twitter:description" content="Compare leasing and buying a car over the same period, including resale value, loan balance and equity. See which option really costs less.">
+<!-- Google Search Console: paste the HTML verification tag here after adding the property. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e94f10'/%3E%3Cpath d='M12 43a20 20 0 1 1 40 0' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 43l11-15' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='43' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('ach-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Lease vs. Buy Car Calculator","url":"https://carxab.github.io/1/calculators/lease-vs-buy-calculator.html","description":"Compare leasing and buying a car over the same period, including resale value, loan balance and equity. See which option really costs less.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"AutoCalc Hub","url":"https://carxab.github.io/1/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://carxab.github.io/1/"},{"@type":"ListItem","position":2,"name":"Auto calculators","item":"https://carxab.github.io/1/#calculators"},{"@type":"ListItem","position":3,"name":"Lease vs. Buy Car Calculator","item":"https://carxab.github.io/1/calculators/lease-vs-buy-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why compare over the same period?","acceptedAnswer":{"@type":"Answer","text":"A lease quote and a loan payment cover different time spans and different ownership. Comparing 36 months of leasing with 60 months of loan payments would overstate the lease's cost, so both scenarios use the same period."}},{"@type":"Question","name":"What resale value should I enter?","acceptedAnswer":{"@type":"Answer","text":"Use a realistic private-party value for a car of that age and mileage. A dealership trade-in offer is usually lower, while an optimistic classified listing may be higher. Try a range to see how sensitive the result is."}},{"@type":"Question","name":"Does leasing make sense for low-mileage drivers?","acceptedAnswer":{"@type":"Answer","text":"It can, because a lease bundles depreciation into a predictable payment and avoids the risk of resale. The trade-off is that you build no equity and may owe fees for excess miles or wear at return."}},{"@type":"Question","name":"What costs are missing from the comparison?","acceptedAnswer":{"@type":"Answer","text":"Sales tax, registration, insurance, maintenance, repairs, lease disposition fees and excess mileage charges. Those costs can shift the answer, especially for a purchase you keep beyond the loan term."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="../index.html">All calculators</a><a href="../calculators/fuel-cost-calculator.html">Fuel cost</a><a href="../calculators/auto-loan-calculator.html">Auto loan</a><a href="../calculators/tire-size-calculator.html">Tire size</a><a href="../calculators/car-depreciation-calculator.html">Depreciation</a></nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M4.5 4.5l1.4 1.4M18.1 18.1l1.4 1.4M2.5 12h2M19.5 12h2M4.5 19.5l1.4-1.4M18.1 5.9l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../index.html#calculators">Calculators</a></li>
+    <li aria-current="page">Lease vs. Buy Car Calculator</li>
+  </ol></nav>
+  <header class="page-head">
+    <p class="eyebrow">Free auto calculator</p>
+    <h1>Lease vs. Buy Car Calculator</h1>
+    <p class="lead">Leasing and buying are rarely compared fairly. This calculator puts both on the same timeline, adds the equity you would have at resale, and shows the real difference.</p>
+  </header>
+  <div class="ad-slot" data-slot="top-banner" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="calc-panel" aria-label="Lease vs. Buy Car Calculator">
+<form id="leaseForm" class="calc-form" novalidate>
+  <fieldset>
+    <legend>Buying scenario</legend>
+    <div class="field-row">
+      <div class="field">
+        <label for="price">Vehicle price ($)</label>
+        <input id="price" name="price" type="number" inputmode="decimal" min="0" step="500" value="38000">
+      </div>
+      <div class="field">
+        <label for="downBuy">Down payment ($)</label>
+        <input id="downBuy" name="downBuy" type="number" inputmode="decimal" min="0" step="500" value="4000">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="apr">Loan APR (%)</label>
+        <input id="apr" name="apr" type="number" inputmode="decimal" min="0" max="35" step="0.1" value="6.9">
+      </div>
+      <div class="field">
+        <label for="term">Loan term (months)</label>
+        <input id="term" name="term" type="number" inputmode="numeric" min="12" max="96" step="6" value="60">
+      </div>
+    </div>
+    <div class="field">
+      <label for="resale">Estimated resale value at the end of the period ($)</label>
+      <input id="resale" name="resale" type="number" inputmode="decimal" min="0" step="500" value="22000">
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Leasing scenario</legend>
+    <div class="field-row">
+      <div class="field">
+        <label for="leasePayment">Monthly lease payment ($)</label>
+        <input id="leasePayment" name="leasePayment" type="number" inputmode="decimal" min="0" step="10" value="489">
+      </div>
+      <div class="field">
+        <label for="leaseDue">Due at signing ($)</label>
+        <input id="leaseDue" name="leaseDue" type="number" inputmode="decimal" min="0" step="100" value="3000">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="leaseTerm">Lease term (months)</label>
+        <input id="leaseTerm" name="leaseTerm" type="number" inputmode="numeric" min="12" max="60" step="6" value="36">
+      </div>
+      <div class="field">
+        <label for="period">Comparison period (months)</label>
+        <input id="period" name="period" type="number" inputmode="numeric" min="12" max="96" step="6" value="36">
+      </div>
+    </div>
+    <div class="actions"><button type="reset" class="btn btn-ghost btn-sm">Reset to example</button></div>
+  </fieldset>
+</form>
+<div class="results" aria-live="polite">
+  <p class="result-label">Net cost to buy after resale</p>
+  <p class="result-value" id="buyNet">&mdash;</p>
+  <div id="leaseVerdict" class="verdict"><strong>Enter both scenarios to compare.</strong></div>
+  <div class="result-rows">
+    <div class="result-row"><span class="k">Net cost to lease</span><span class="v" id="leaseNet">&mdash;</span></div>
+    <div class="result-row"><span class="k">Buy: average monthly cost</span><span class="v" id="monthlyBuy">&mdash;</span></div>
+    <div class="result-row"><span class="k">Lease: average monthly cost</span><span class="v" id="monthlyLease">&mdash;</span></div>
+    <div class="result-row"><span class="k">Monthly loan payment</span><span class="v" id="loanPayment">&mdash;</span></div>
+    <div class="result-row"><span class="k">Loan payments made</span><span class="v" id="buyMonthsLabel">&mdash;</span></div>
+    <div class="result-row"><span class="k">Total of loan payments</span><span class="v" id="buyTotalLabel">&mdash;</span></div>
+    <div class="result-row"><span class="k">Loan balance when you sell</span><span class="v" id="balanceRemaining">&mdash;</span></div>
+    <div class="result-row"><span class="k">Equity at trade-in</span><span class="v" id="equityAmount">&mdash;</span></div>
+    <div class="result-row"><span class="k">Lease payments made</span><span class="v" id="leaseMonthsLabel">&mdash;</span></div>
+    <div class="result-row"><span class="k">Due at signing plus lease payments</span><span class="v" id="leaseTotal">&mdash;</span></div>
+  </div>
+  <div class="actions">
+    <button type="button" class="btn btn-primary btn-sm" id="copyLease">Copy Result</button>
+    <button type="button" class="btn btn-sm" id="shareLease">Share Link with Values</button>
+  </div>
+  <p class="note"><strong>Assumption:</strong> you sell the purchased car at the estimated resale value at the end of the comparison period and repay the remaining loan balance from the sale. Taxes, fees, insurance and maintenance are excluded from both scenarios.</p>
+</div>
+  </section>
+  <div class="ad-slot" data-slot="in-content" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <div class="content-grid">
+    <article class="prose">
+<h2>How to Use This Calculator</h2>
+<p>Enter the price of the car once, then describe the two ways you could pay for it. For the purchase, add your down payment, the loan APR and the loan term. For the lease, enter the advertised monthly payment, the amount due at signing and the lease term. The two numbers that make the comparison honest are the estimated resale value at the end of the period and the comparison period itself. Keep the period equal to the lease term, usually 36 months, so both options cover the same slice of your life.</p>
+
+<h2>Formula &amp; Calculation Method</h2>
+<p>The buy side is an amortized loan. The monthly payment uses the standard formula, and the remaining balance after k payments is calculated from the same loan:</p>
+<span class="formula">loan payment = P &times; r &divide; (1 &minus; (1 + r)<sup>&minus;n</sup>)
+balance = P &times; (1 + r)<sup>k</sup> &minus; payment &times; ((1 + r)<sup>k</sup> &minus; 1) &divide; r</span>
+<p>When you sell, the equity is the resale value minus the remaining balance. The net cost to buy is your down payment plus the payments you made, minus that equity:</p>
+<span class="formula">equity = resale value &minus; remaining balance
+net cost to buy = down payment + loan payments &minus; equity
+net cost to lease = due at signing + monthly lease &times; months</span>
+<p>Dividing each net cost by the number of months gives an average monthly cost, which is the fairest way to compare a lease payment with a loan payment.</p>
+
+<h2>Practical Example</h2>
+<p>A $38,000 car with $4,000 down at 6.9 percent over 60 months has a loan payment of about $672. Over a 36-month comparison period you pay $4,000 plus 36 payments, or about $28,178. The remaining loan balance is roughly $15,006. If the car is worth $22,000 when you sell, the equity is about $6,994, so the net cost to buy is about $21,184.</p>
+<p>The lease in this example has $3,000 due at signing and a $489 payment for 36 months, for a total of $20,604. Leasing is cheaper by about $590 over the period, but you own nothing at the end. A higher resale value or a lower loan APR can easily flip the result, which is why the resale estimate deserves real research rather than a guess.</p>
+
+<h2>What the Comparison Leaves Out</h2>
+<p>Leases often charge disposition fees, excess mileage fees and wear-and-tear charges at return. Buying carries sales tax, registration, maintenance and repair costs after the warranty ends. Insurance can differ between a leased and an owned vehicle. The calculator focuses on depreciation and financing, so treat a close result as a signal to read both contracts carefully rather than as a final verdict.</p>
+    </article>
+    <aside class="sidebar">
+      <div class="side-card">
+        <h2>Related auto calculators</h2>
+        <ul><li><a href="../calculators/auto-loan-calculator.html">Auto Loan & Monthly Car Payment Calculator</a></li><li><a href="../calculators/car-depreciation-calculator.html">Car Depreciation Calculator</a></li><li><a href="../calculators/ev-charging-calculator.html">EV Charging Cost & Gas Savings Calculator</a></li></ul>
+      </div>
+      <div class="ad-slot" data-slot="sidebar" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+    </aside>
+  </div>
+  <section class="faq" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">Frequently asked questions</h2>
+<details><summary>Why compare over the same period?</summary><div class="faq-answer"><p>A lease quote and a loan payment cover different time spans and different ownership. Comparing 36 months of leasing with 60 months of loan payments would overstate the lease's cost, so both scenarios use the same period.</p></div></details><details><summary>What resale value should I enter?</summary><div class="faq-answer"><p>Use a realistic private-party value for a car of that age and mileage. A dealership trade-in offer is usually lower, while an optimistic classified listing may be higher. Try a range to see how sensitive the result is.</p></div></details><details><summary>Does leasing make sense for low-mileage drivers?</summary><div class="faq-answer"><p>It can, because a lease bundles depreciation into a predictable payment and avoids the risk of resale. The trade-off is that you build no equity and may owe fees for excess miles or wear at return.</p></div></details><details><summary>What costs are missing from the comparison?</summary><div class="faq-answer"><p>Sales tax, registration, insurance, maintenance, repairs, lease disposition fees and excess mileage charges. Those costs can shift the answer, especially for a purchase you keep beyond the loan term.</p></div></details>
+  </section>
+  <div class="ad-slot" data-slot="bottom" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="related" aria-labelledby="relatedTitle">
+    <h2 id="relatedTitle">Related Auto Calculators</h2>
+    <div class="related-grid"><a class="related-card" href="../calculators/auto-loan-calculator.html"><strong>Auto Loan & Monthly Car Payment Calculator</strong><span>Turn a sticker price into a real monthly payment and interest total.</span></a><a class="related-card" href="../calculators/car-depreciation-calculator.html"><strong>Car Depreciation Calculator</strong><span>See how much value your car loses each year, including mileage.</span></a><a class="related-card" href="../calculators/ev-charging-calculator.html"><strong>EV Charging Cost & Gas Savings Calculator</strong><span>See whether charging really costs less than gasoline.</span></a></div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+        <p>Independent, browser-based car and auto calculators for drivers in the United States, Canada, the United Kingdom and beyond. No accounts, no data collection from your inputs.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Running costs</h2>
+        <ul>
+          <li><a href="../calculators/fuel-cost-calculator.html">Fuel cost calculator</a></li>
+          <li><a href="../calculators/ev-charging-calculator.html">EV charging cost</a></li>
+          <li><a href="../calculators/car-depreciation-calculator.html">Car depreciation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Buying &amp; ownership</h2>
+        <ul>
+          <li><a href="../calculators/auto-loan-calculator.html">Auto loan payment</a></li>
+          <li><a href="../calculators/lease-vs-buy-calculator.html">Lease vs. buy</a></li>
+          <li><a href="../calculators/tire-size-calculator.html">Tire size comparison</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Performance &amp; engine</h2>
+        <ul>
+          <li><a href="../calculators/quarter-mile-calculator.html">0-60 &amp; quarter mile</a></li>
+          <li><a href="../calculators/engine-displacement-calculator.html">Engine displacement</a></li>
+          <li><a href="../about.html">About</a> · <a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> AutoCalc Hub. Estimates only &mdash; not financial advice.</p>
+      <p><a href="../privacy-policy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-reset>Cookie settings</button></p>
+    </div>
+  </div>
+</footer>
+<div class="cookie-banner" data-cookie-banner hidden role="region" aria-label="Cookie consent">
+  <h2>Cookies and ads</h2>
+  <p>We use local storage to remember your units and theme. With your consent, Google AdSense may also use cookies to show and measure ads. Read our <a href="../privacy-policy.html">Privacy Policy</a> for details.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-cookie-action="accepted">Accept all</button>
+    <button type="button" class="btn btn-sm" data-cookie-action="essential">Essential only</button>
+  </div>
+</div>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lease-vs-buy.js" defer></script>
+</body>
+</html>

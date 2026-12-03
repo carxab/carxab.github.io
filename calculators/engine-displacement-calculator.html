@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engine Displacement &amp; Compression Ratio Calculator</title>
+<meta name="description" content="Calculate engine displacement in cc, liters and cubic inches from bore, stroke and cylinders, plus static compression ratio.">
+<link rel="canonical" href="https://carxab.github.io/1/calculators/engine-displacement-calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="AutoCalc Hub">
+<meta name="theme-color" content="#e94f10">
+<meta property="og:site_name" content="AutoCalc Hub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Engine Displacement &amp; Compression Ratio Calculator">
+<meta property="og:description" content="Calculate engine displacement in cc, liters and cubic inches from bore, stroke and cylinders, plus static compression ratio.">
+<meta property="og:url" content="https://carxab.github.io/1/calculators/engine-displacement-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Engine Displacement &amp; Compression Ratio Calculator">
+<meta name="twitter:description" content="Calculate engine displacement in cc, liters and cubic inches from bore, stroke and cylinders, plus static compression ratio.">
+<!-- Google Search Console: paste the HTML verification tag here after adding the property. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e94f10'/%3E%3Cpath d='M12 43a20 20 0 1 1 40 0' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 43l11-15' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='43' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('ach-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Engine Displacement & Compression Ratio Calculator","url":"https://carxab.github.io/1/calculators/engine-displacement-calculator.html","description":"Calculate engine displacement in cc, liters and cubic inches from bore, stroke and cylinders, plus static compression ratio.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"AutoCalc Hub","url":"https://carxab.github.io/1/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://carxab.github.io/1/"},{"@type":"ListItem","position":2,"name":"Auto calculators","item":"https://carxab.github.io/1/#calculators"},{"@type":"ListItem","position":3,"name":"Engine Displacement & Compression Ratio Calculator","item":"https://carxab.github.io/1/calculators/engine-displacement-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is engine displacement?","acceptedAnswer":{"@type":"Answer","text":"It is the total volume swept by all pistons in one full revolution of the crankshaft, usually quoted in liters, cubic centimeters or cubic inches."}},{"@type":"Question","name":"What is static compression ratio?","acceptedAnswer":{"@type":"Answer","text":"It is the ratio of the cylinder volume at bottom dead center to the volume at top dead center, including the combustion chamber. A 10.5:1 engine squeezes the mixture to one tenth of its original volume."}},{"@type":"Question","name":"How do I convert cubic inches to liters?","acceptedAnswer":{"@type":"Answer","text":"Multiply cubic inches by 16.387 to get cubic centimeters, then divide by 1,000 to get liters. A 350 cubic-inch engine is about 5,735 cc, or 5.7 liters."}},{"@type":"Question","name":"Can I use this for a motorcycle engine?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enter the bore and stroke, the number of cylinders and the chamber volume if you know it. Motorcycle engines often have short strokes and high compression ratios, so double-check the units."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="../index.html">All calculators</a><a href="../calculators/fuel-cost-calculator.html">Fuel cost</a><a href="../calculators/auto-loan-calculator.html">Auto loan</a><a href="../calculators/tire-size-calculator.html">Tire size</a><a href="../calculators/car-depreciation-calculator.html">Depreciation</a></nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M4.5 4.5l1.4 1.4M18.1 18.1l1.4 1.4M2.5 12h2M19.5 12h2M4.5 19.5l1.4-1.4M18.1 5.9l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../index.html#calculators">Calculators</a></li>
+    <li aria-current="page">Engine Displacement & Compression Ratio Calculator</li>
+  </ol></nav>
+  <header class="page-head">
+    <p class="eyebrow">Free auto calculator</p>
+    <h1>Engine Displacement & Compression Ratio Calculator</h1>
+    <p class="lead">Work out engine size from bore, stroke and cylinder count, and see the static compression ratio from your chamber volume.</p>
+  </header>
+  <div class="ad-slot" data-slot="top-banner" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="calc-panel" aria-label="Engine Displacement & Compression Ratio Calculator">
+<form id="engineForm" class="calc-form" novalidate>
+  <fieldset>
+    <legend>Engine geometry</legend>
+    <div class="unit-row">
+      <span class="unit-label">Units</span>
+      <div class="segmented" data-unit-group role="group" aria-label="Measurement system">
+        <button type="button" data-unit="us" aria-pressed="true">US</button>
+        <button type="button" data-unit="metric" aria-pressed="false">Metric</button>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="bore" id="boreLabel">Cylinder bore (inches)</label>
+        <div class="input-wrap"><input id="bore" name="bore" type="number" inputmode="decimal" min="0.5" step="0.001" value="3.917"><span class="unit" id="boreUnit">in</span></div>
+      </div>
+      <div class="field">
+        <label for="stroke" id="strokeLabel">Piston stroke (inches)</label>
+        <div class="input-wrap"><input id="stroke" name="stroke" type="number" inputmode="decimal" min="0.5" step="0.001" value="3.578"><span class="unit" id="strokeUnit">in</span></div>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="cylinders">Number of cylinders</label>
+        <input id="cylinders" name="cylinders" type="number" inputmode="numeric" min="1" max="16" step="1" value="8">
+      </div>
+      <div class="field">
+        <label for="chamber">Combustion chamber volume (cc)</label>
+        <input id="chamber" name="chamber" type="number" inputmode="decimal" min="0" step="1" value="74">
+      </div>
+    </div>
+    <div class="actions"><button type="reset" class="btn btn-ghost btn-sm">Reset to example</button></div>
+  </fieldset>
+</form>
+<div class="results" aria-live="polite">
+  <p class="result-label">Engine displacement</p>
+  <p class="result-value" id="displacementCc">&mdash;</p>
+  <p class="result-sub" id="engineSummary">&mdash;</p>
+  <div class="result-rows">
+    <div class="result-row"><span class="k">Displacement in liters</span><span class="v" id="displacementLiters">&mdash;</span></div>
+    <div class="result-row"><span class="k">Displacement in cubic inches</span><span class="v" id="displacementCi">&mdash;</span></div>
+    <div class="result-row"><span class="k">Swept volume per cylinder</span><span class="v" id="sweptVolume">&mdash;</span></div>
+    <div class="result-row"><span class="k">Static compression ratio</span><span class="v" id="compressionRatio">&mdash;</span></div>
+    <div class="result-row"><span class="k">Chamber volume used</span><span class="v" id="chamberVolume">&mdash;</span></div>
+    <div class="result-row"><span class="k">Bore &times; stroke</span><span class="v" id="boreStroke">&mdash;</span></div>
+  </div>
+  <div id="engineVerdict" class="verdict"></div>
+  <div class="actions">
+    <button type="button" class="btn btn-primary btn-sm" id="copyEngine">Copy Result</button>
+    <button type="button" class="btn btn-sm" id="shareEngine">Share Link with Values</button>
+  </div>
+  <p class="note"><strong>Note:</strong> the compression ratio uses static geometry and the chamber volume you enter. It does not account for piston dome or dish volume, deck clearance, head gasket volume or valve reliefs, so a measured engine can differ.</p>
+</div>
+  </section>
+  <div class="ad-slot" data-slot="in-content" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <div class="content-grid">
+    <article class="prose">
+<h2>How to Use This Calculator</h2>
+<p>Enter the cylinder bore and piston stroke in inches or millimeters, then set the number of cylinders. The calculator immediately returns displacement in cubic centimeters, liters and cubic inches. If you also know the combustion chamber volume in cubic centimeters, enter it to get the static compression ratio. Use the manufacturer's specification when you have it, and measure the bore and stroke when you are building or rebuilding an engine.</p>
+
+<h2>Formula &amp; Calculation Method</h2>
+<p>Each cylinder sweeps the volume of a cylinder with the bore as its diameter and the stroke as its height. Multiplying by the number of cylinders gives total displacement:</p>
+<span class="formula">swept volume per cylinder = &pi; &divide; 4 &times; bore<sup>2</sup> &times; stroke
+displacement = swept volume &times; number of cylinders</span>
+<p>For cubic inches to metric, multiply by 16.387 to get cubic centimeters, then divide by 1,000 for liters. The static compression ratio compares the swept volume plus the chamber volume with the chamber volume alone:</p>
+<span class="formula">compression ratio = (swept volume + chamber volume) &divide; chamber volume</span>
+
+<h2>Practical Example</h2>
+<p>A classic 5.7-liter V8 with a 3.917-inch bore, a 3.578-inch stroke and eight cylinders sweeps about 706.5 cc per cylinder. That gives about 5,652 cc, or 5.65 liters and 344.9 cubic inches. With a 74 cc combustion chamber, the static compression ratio is about 10.55:1, close to the published specification for that engine family.</p>
+<p>In metric, the same engine has a 99.5 mm bore and a 90.9 mm stroke. A 2.0-liter four-cylinder with an 86 mm bore and an 86 mm stroke sweeps about 499.6 cc per cylinder, for 1,998 cc in total, and a 10.0:1 compression ratio with a 55.5 cc chamber.</p>
+
+<h2>Why the Numbers Matter</h2>
+<p>Displacement is a rough proxy for airflow and torque potential, but modern engines make very different power from the same displacement through turbocharging, direct injection and variable valve timing. Compression ratio affects thermal efficiency, fuel octane requirements and knock resistance. Static compression ratio is only part of the story: cam timing changes the dynamic compression an engine actually sees.</p>
+    </article>
+    <aside class="sidebar">
+      <div class="side-card">
+        <h2>Related auto calculators</h2>
+        <ul><li><a href="../calculators/quarter-mile-calculator.html">0-60 MPH & Quarter Mile Time Calculator</a></li><li><a href="../calculators/tire-size-calculator.html">Tire Size Comparison & Speedometer Error Calculator</a></li><li><a href="../calculators/fuel-cost-calculator.html">Fuel Cost & Trip Calculator</a></li></ul>
+      </div>
+      <div class="ad-slot" data-slot="sidebar" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+    </aside>
+  </div>
+  <section class="faq" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">Frequently asked questions</h2>
+<details><summary>What is engine displacement?</summary><div class="faq-answer"><p>It is the total volume swept by all pistons in one full revolution of the crankshaft, usually quoted in liters, cubic centimeters or cubic inches.</p></div></details><details><summary>What is static compression ratio?</summary><div class="faq-answer"><p>It is the ratio of the cylinder volume at bottom dead center to the volume at top dead center, including the combustion chamber. A 10.5:1 engine squeezes the mixture to one tenth of its original volume.</p></div></details><details><summary>How do I convert cubic inches to liters?</summary><div class="faq-answer"><p>Multiply cubic inches by 16.387 to get cubic centimeters, then divide by 1,000 to get liters. A 350 cubic-inch engine is about 5,735 cc, or 5.7 liters.</p></div></details><details><summary>Can I use this for a motorcycle engine?</summary><div class="faq-answer"><p>Yes. Enter the bore and stroke, the number of cylinders and the chamber volume if you know it. Motorcycle engines often have short strokes and high compression ratios, so double-check the units.</p></div></details>
+  </section>
+  <div class="ad-slot" data-slot="bottom" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="related" aria-labelledby="relatedTitle">
+    <h2 id="relatedTitle">Related Auto Calculators</h2>
+    <div class="related-grid"><a class="related-card" href="../calculators/quarter-mile-calculator.html"><strong>0-60 MPH & Quarter Mile Time Calculator</strong><span>Estimate 0-60, quarter-mile ET and trap speed from weight and power.</span></a><a class="related-card" href="../calculators/tire-size-calculator.html"><strong>Tire Size Comparison & Speedometer Error Calculator</strong><span>Compare diameters, clearance and speedometer error at a glance.</span></a><a class="related-card" href="../calculators/fuel-cost-calculator.html"><strong>Fuel Cost & Trip Calculator</strong><span>Fuel, mileage and a fair split for any road trip.</span></a></div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+        <p>Independent, browser-based car and auto calculators for drivers in the United States, Canada, the United Kingdom and beyond. No accounts, no data collection from your inputs.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Running costs</h2>
+        <ul>
+          <li><a href="../calculators/fuel-cost-calculator.html">Fuel cost calculator</a></li>
+          <li><a href="../calculators/ev-charging-calculator.html">EV charging cost</a></li>
+          <li><a href="../calculators/car-depreciation-calculator.html">Car depreciation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Buying &amp; ownership</h2>
+        <ul>
+          <li><a href="../calculators/auto-loan-calculator.html">Auto loan payment</a></li>
+          <li><a href="../calculators/lease-vs-buy-calculator.html">Lease vs. buy</a></li>
+          <li><a href="../calculators/tire-size-calculator.html">Tire size comparison</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Performance &amp; engine</h2>
+        <ul>
+          <li><a href="../calculators/quarter-mile-calculator.html">0-60 &amp; quarter mile</a></li>
+          <li><a href="../calculators/engine-displacement-calculator.html">Engine displacement</a></li>
+          <li><a href="../about.html">About</a> · <a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> AutoCalc Hub. Estimates only &mdash; not financial advice.</p>
+      <p><a href="../privacy-policy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-reset>Cookie settings</button></p>
+    </div>
+  </div>
+</footer>
+<div class="cookie-banner" data-cookie-banner hidden role="region" aria-label="Cookie consent">
+  <h2>Cookies and ads</h2>
+  <p>We use local storage to remember your units and theme. With your consent, Google AdSense may also use cookies to show and measure ads. Read our <a href="../privacy-policy.html">Privacy Policy</a> for details.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-cookie-action="accepted">Accept all</button>
+    <button type="button" class="btn btn-sm" data-cookie-action="essential">Essential only</button>
+  </div>
+</div>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/engine-displacement.js" defer></script>
+</body>
+</html>

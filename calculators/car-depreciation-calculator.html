@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Depreciation Calculator by Year &amp; Mileage</title>
+<meta name="description" content="Estimate your car&#x27;s value after any number of years, including mileage penalties, with a year-by-year chart and table.">
+<link rel="canonical" href="https://carxab.github.io/1/calculators/car-depreciation-calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="AutoCalc Hub">
+<meta name="theme-color" content="#e94f10">
+<meta property="og:site_name" content="AutoCalc Hub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Car Depreciation Calculator by Year &amp; Mileage">
+<meta property="og:description" content="Estimate your car&#x27;s value after any number of years, including mileage penalties, with a year-by-year chart and table.">
+<meta property="og:url" content="https://carxab.github.io/1/calculators/car-depreciation-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Car Depreciation Calculator by Year &amp; Mileage">
+<meta name="twitter:description" content="Estimate your car&#x27;s value after any number of years, including mileage penalties, with a year-by-year chart and table.">
+<!-- Google Search Console: paste the HTML verification tag here after adding the property. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e94f10'/%3E%3Cpath d='M12 43a20 20 0 1 1 40 0' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 43l11-15' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='43' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('ach-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Car Depreciation Calculator","url":"https://carxab.github.io/1/calculators/car-depreciation-calculator.html","description":"Estimate your car's value after any number of years, including mileage penalties, with a year-by-year chart and table.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"AutoCalc Hub","url":"https://carxab.github.io/1/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://carxab.github.io/1/"},{"@type":"ListItem","position":2,"name":"Auto calculators","item":"https://carxab.github.io/1/#calculators"},{"@type":"ListItem","position":3,"name":"Car Depreciation Calculator","item":"https://carxab.github.io/1/calculators/car-depreciation-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is normal car depreciation?","acceptedAnswer":{"@type":"Answer","text":"A new car commonly loses around 20 percent in the first year and another 10 to 15 percent per year after that. Trucks and desirable models can hold value better, while luxury sedans and some EVs can fall faster."}},{"@type":"Question","name":"Do miles matter more than age?","acceptedAnswer":{"@type":"Answer","text":"Both matter. Age drives most of the value loss, and above-average mileage reduces the price further. Very low mileage helps, but it rarely fully offsets an older model year."}},{"@type":"Question","name":"How can I reduce depreciation?","acceptedAnswer":{"@type":"Answer","text":"Buying a lightly used car instead of new avoids the steepest first-year drop. Keeping service records, maintaining the car, choosing a popular color and avoiding modifications all help at resale."}},{"@type":"Question","name":"Is this estimate guaranteed?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning estimate based on a steady depreciation curve and your mileage assumptions. Local demand, condition, accidents, options and market conditions can produce a very different number."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="../index.html">All calculators</a><a href="../calculators/fuel-cost-calculator.html">Fuel cost</a><a href="../calculators/auto-loan-calculator.html">Auto loan</a><a href="../calculators/tire-size-calculator.html">Tire size</a><a href="../calculators/car-depreciation-calculator.html" aria-current="page">Depreciation</a></nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M4.5 4.5l1.4 1.4M18.1 18.1l1.4 1.4M2.5 12h2M19.5 12h2M4.5 19.5l1.4-1.4M18.1 5.9l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../index.html#calculators">Calculators</a></li>
+    <li aria-current="page">Car Depreciation Calculator</li>
+  </ol></nav>
+  <header class="page-head">
+    <p class="eyebrow">Free auto calculator</p>
+    <h1>Car Depreciation Calculator</h1>
+    <p class="lead">Estimate what your car will be worth after the years you own it, including the extra loss from above-average mileage.</p>
+  </header>
+  <div class="ad-slot" data-slot="top-banner" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="calc-panel" aria-label="Car Depreciation Calculator">
+<form id="depreciationForm" class="calc-form" novalidate>
+  <fieldset>
+    <legend>Vehicle and ownership</legend>
+    <div class="unit-row">
+      <span class="unit-label">Units</span>
+      <div class="segmented" data-unit-group role="group" aria-label="Measurement system">
+        <button type="button" data-unit="us" aria-pressed="true">US</button>
+        <button type="button" data-unit="metric" aria-pressed="false">Metric</button>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="price">Purchase price ($)</label>
+        <input id="price" name="price" type="number" inputmode="decimal" min="0" step="500" value="35000">
+      </div>
+      <div class="field">
+        <label for="years">Years owned</label>
+        <input id="years" name="years" type="number" inputmode="numeric" min="1" max="20" step="1" value="5">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="firstYear">First-year depreciation (%)</label>
+        <input id="firstYear" name="firstYear" type="number" inputmode="decimal" min="0" max="100" step="1" value="20">
+      </div>
+      <div class="field">
+        <label for="annualRate">Depreciation after year one (% per year)</label>
+        <input id="annualRate" name="annualRate" type="number" inputmode="decimal" min="0" max="100" step="1" value="12">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="milesPerYear" id="milesLabel">Miles driven per year</label>
+        <div class="input-wrap"><input id="milesPerYear" name="milesPerYear" type="number" inputmode="numeric" min="0" step="500" value="15000"><span class="unit" id="milesUnit">mi</span></div>
+      </div>
+      <div class="field">
+        <label for="expectedMiles" id="expectedLabel">Average annual miles</label>
+        <div class="input-wrap"><input id="expectedMiles" name="expectedMiles" type="number" inputmode="numeric" min="0" step="500" value="12000"><span class="unit" id="expectedUnit">mi</span></div>
+      </div>
+    </div>
+    <div class="field">
+      <label for="penalty" id="penaltyLabel">Value lost per excess mile ($)</label>
+      <input id="penalty" name="penalty" type="number" inputmode="decimal" min="0" step="0.01" value="0.10">
+    </div>
+    <div class="actions"><button type="reset" class="btn btn-ghost btn-sm">Reset to example</button></div>
+  </fieldset>
+</form>
+<div class="results" aria-live="polite">
+  <p class="result-label">Estimated value after ownership</p>
+  <p class="result-value" id="currentValue">&mdash;</p>
+  <p class="result-sub" id="depSummary">&mdash;</p>
+  <div id="depChart" class="chart"></div>
+  <div class="result-rows">
+    <div class="result-row"><span class="k">Total depreciation</span><span class="v" id="totalDepreciation">&mdash;</span></div>
+    <div class="result-row"><span class="k">Value lost</span><span class="v" id="depreciationPct">&mdash;</span></div>
+    <div class="result-row"><span class="k">Average per year</span><span class="v" id="averageYearly">&mdash;</span></div>
+    <div class="result-row"><span class="k">Value before mileage penalty</span><span class="v" id="baseValue">&mdash;</span></div>
+    <div class="result-row"><span class="k">Mileage penalty</span><span class="v" id="mileagePenalty">&mdash;</span></div>
+  </div>
+  <div id="depVerdict" class="verdict"></div>
+  <div class="actions">
+    <button type="button" class="btn btn-primary btn-sm" id="copyDepreciation">Copy Result</button>
+    <button type="button" class="btn btn-sm" id="shareDepreciation">Share Link with Values</button>
+  </div>
+  <p class="note"><strong>Estimate only:</strong> actual resale value depends on condition, history, options, color, local demand and market timing. Use this as a budget baseline, not as an appraisal.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Estimated value and depreciation by year</caption>
+      <thead><tr><th>Year</th><th>Estimated value</th><th>Depreciation</th><th>Value retained</th></tr></thead>
+      <tbody id="depTableBody"></tbody>
+    </table>
+  </div>
+</div>
+  </section>
+  <div class="ad-slot" data-slot="in-content" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <div class="content-grid">
+    <article class="prose">
+<h2>How to Use This Calculator</h2>
+<p>Enter what you paid or expect to pay for the car, then set the number of years you plan to keep it. Use a first-year depreciation rate for the steep drop that happens when a new car becomes used, and a lower annual rate for the years that follow. Add your annual mileage and the average mileage for that vehicle class. If you drive more than average, the calculator applies the per-mile penalty you enter so the estimate reflects the extra wear.</p>
+
+<h2>Formula &amp; Calculation Method</h2>
+<p>The value is reduced by the first-year rate, then by the annual rate for every year after that. Mileage is applied as a separate penalty per excess mile:</p>
+<span class="formula">value after year 1 = price &times; (1 &minus; first-year rate)
+value after year n = price &times; (1 &minus; first-year rate) &times; (1 &minus; annual rate)<sup>n&minus;1</sup>
+mileage penalty = (annual miles &minus; average miles) &times; years &times; cost per excess mile</span>
+<p>The mileage penalty is subtracted from the depreciated value. The chart and the table use the same series, so the point at each year matches the row in the table below it.</p>
+
+<h2>Practical Example</h2>
+<p>A $35,000 car that loses 20 percent in the first year and 12 percent per year afterwards is worth about $28,000 after one year and about $16,800 after five years. Driving 15,000 miles a year instead of the 12,000-mile average adds 3,000 excess miles per year, or 15,000 over five years. At 10 cents per mile, the mileage penalty is $1,500, which brings the estimate down to about $15,300.</p>
+<p>That is total depreciation of about $19,700, or 56 percent of the original price, and an average cost of roughly $3,940 per year. Buying the same car three years old instead of new can avoid the steep first-year drop, which is often the single largest saving in the whole calculation.</p>
+
+<h2>What Changes Real Depreciation</h2>
+<p>Brand and model reputation, fuel prices, redesigns, recalls, accident history, service records and local supply all move resale values. Trucks and some enthusiast cars can hold value far better than the default curve, while luxury sedans and some electric vehicles can fall faster. Use the default rates as a starting point, then adjust them to match listings for your specific model in your area.</p>
+    </article>
+    <aside class="sidebar">
+      <div class="side-card">
+        <h2>Related auto calculators</h2>
+        <ul><li><a href="../calculators/auto-loan-calculator.html">Auto Loan & Monthly Car Payment Calculator</a></li><li><a href="../calculators/lease-vs-buy-calculator.html">Lease vs. Buy Car Calculator</a></li><li><a href="../calculators/tire-size-calculator.html">Tire Size Comparison & Speedometer Error Calculator</a></li></ul>
+      </div>
+      <div class="ad-slot" data-slot="sidebar" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+    </aside>
+  </div>
+  <section class="faq" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">Frequently asked questions</h2>
+<details><summary>What is normal car depreciation?</summary><div class="faq-answer"><p>A new car commonly loses around 20 percent in the first year and another 10 to 15 percent per year after that. Trucks and desirable models can hold value better, while luxury sedans and some EVs can fall faster.</p></div></details><details><summary>Do miles matter more than age?</summary><div class="faq-answer"><p>Both matter. Age drives most of the value loss, and above-average mileage reduces the price further. Very low mileage helps, but it rarely fully offsets an older model year.</p></div></details><details><summary>How can I reduce depreciation?</summary><div class="faq-answer"><p>Buying a lightly used car instead of new avoids the steepest first-year drop. Keeping service records, maintaining the car, choosing a popular color and avoiding modifications all help at resale.</p></div></details><details><summary>Is this estimate guaranteed?</summary><div class="faq-answer"><p>No. It is a planning estimate based on a steady depreciation curve and your mileage assumptions. Local demand, condition, accidents, options and market conditions can produce a very different number.</p></div></details>
+  </section>
+  <div class="ad-slot" data-slot="bottom" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="related" aria-labelledby="relatedTitle">
+    <h2 id="relatedTitle">Related Auto Calculators</h2>
+    <div class="related-grid"><a class="related-card" href="../calculators/auto-loan-calculator.html"><strong>Auto Loan & Monthly Car Payment Calculator</strong><span>Turn a sticker price into a real monthly payment and interest total.</span></a><a class="related-card" href="../calculators/lease-vs-buy-calculator.html"><strong>Lease vs. Buy Car Calculator</strong><span>Compare leasing and buying on an honest, equal-term basis.</span></a><a class="related-card" href="../calculators/tire-size-calculator.html"><strong>Tire Size Comparison & Speedometer Error Calculator</strong><span>Compare diameters, clearance and speedometer error at a glance.</span></a></div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+        <p>Independent, browser-based car and auto calculators for drivers in the United States, Canada, the United Kingdom and beyond. No accounts, no data collection from your inputs.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Running costs</h2>
+        <ul>
+          <li><a href="../calculators/fuel-cost-calculator.html">Fuel cost calculator</a></li>
+          <li><a href="../calculators/ev-charging-calculator.html">EV charging cost</a></li>
+          <li><a href="../calculators/car-depreciation-calculator.html">Car depreciation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Buying &amp; ownership</h2>
+        <ul>
+          <li><a href="../calculators/auto-loan-calculator.html">Auto loan payment</a></li>
+          <li><a href="../calculators/lease-vs-buy-calculator.html">Lease vs. buy</a></li>
+          <li><a href="../calculators/tire-size-calculator.html">Tire size comparison</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Performance &amp; engine</h2>
+        <ul>
+          <li><a href="../calculators/quarter-mile-calculator.html">0-60 &amp; quarter mile</a></li>
+          <li><a href="../calculators/engine-displacement-calculator.html">Engine displacement</a></li>
+          <li><a href="../about.html">About</a> · <a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> AutoCalc Hub. Estimates only &mdash; not financial advice.</p>
+      <p><a href="../privacy-policy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-reset>Cookie settings</button></p>
+    </div>
+  </div>
+</footer>
+<div class="cookie-banner" data-cookie-banner hidden role="region" aria-label="Cookie consent">
+  <h2>Cookies and ads</h2>
+  <p>We use local storage to remember your units and theme. With your consent, Google AdSense may also use cookies to show and measure ads. Read our <a href="../privacy-policy.html">Privacy Policy</a> for details.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-cookie-action="accepted">Accept all</button>
+    <button type="button" class="btn btn-sm" data-cookie-action="essential">Essential only</button>
+  </div>
+</div>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/car-depreciation.js" defer></script>
+</body>
+</html>

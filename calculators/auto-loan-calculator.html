@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Loan Calculator – Monthly Car Payment</title>
+<meta name="description" content="Calculate your monthly car payment with down payment, trade-in, sales tax, fees and APR. See total interest and out-of-pocket cost.">
+<link rel="canonical" href="https://carxab.github.io/1/calculators/auto-loan-calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="AutoCalc Hub">
+<meta name="theme-color" content="#e94f10">
+<meta property="og:site_name" content="AutoCalc Hub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Auto Loan Calculator – Monthly Car Payment">
+<meta property="og:description" content="Calculate your monthly car payment with down payment, trade-in, sales tax, fees and APR. See total interest and out-of-pocket cost.">
+<meta property="og:url" content="https://carxab.github.io/1/calculators/auto-loan-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Auto Loan Calculator – Monthly Car Payment">
+<meta name="twitter:description" content="Calculate your monthly car payment with down payment, trade-in, sales tax, fees and APR. See total interest and out-of-pocket cost.">
+<!-- Google Search Console: paste the HTML verification tag here after adding the property. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e94f10'/%3E%3Cpath d='M12 43a20 20 0 1 1 40 0' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 43l11-15' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='43' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('ach-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Auto Loan & Monthly Car Payment Calculator","url":"https://carxab.github.io/1/calculators/auto-loan-calculator.html","description":"Calculate your monthly car payment with down payment, trade-in, sales tax, fees and APR. See total interest and out-of-pocket cost.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"AutoCalc Hub","url":"https://carxab.github.io/1/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://carxab.github.io/1/"},{"@type":"ListItem","position":2,"name":"Auto calculators","item":"https://carxab.github.io/1/#calculators"},{"@type":"ListItem","position":3,"name":"Auto Loan & Monthly Car Payment Calculator","item":"https://carxab.github.io/1/calculators/auto-loan-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is included in the amount financed?","acceptedAnswer":{"@type":"Answer","text":"Vehicle price plus sales tax, title, registration and dealer fees, minus the down payment and trade-in value. Optional products such as extended warranties or gap insurance add to it if you roll them into the loan."}},{"@type":"Question","name":"Does a longer loan term lower my payment?","acceptedAnswer":{"@type":"Answer","text":"Yes, the monthly payment falls, but you usually pay more interest overall and stay underwater on the loan longer. Compare total interest and the total of payments, not just the monthly figure."}},{"@type":"Question","name":"Does a trade-in reduce sales tax?","acceptedAnswer":{"@type":"Answer","text":"In most US states, sales tax is calculated on the price minus the trade-in, which is one reason a trade-in can be worth more than its cash offer. Local rules vary, so confirm with your dealer or state revenue office."}},{"@type":"Question","name":"Should I enter APR or the monthly interest rate?","acceptedAnswer":{"@type":"Answer","text":"Enter the APR from the financing offer. The calculator converts it to a monthly rate internally. If you only have a monthly rate, multiply it by 12 to approximate the APR, then check the lender's disclosure."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="../index.html">All calculators</a><a href="../calculators/fuel-cost-calculator.html">Fuel cost</a><a href="../calculators/auto-loan-calculator.html" aria-current="page">Auto loan</a><a href="../calculators/tire-size-calculator.html">Tire size</a><a href="../calculators/car-depreciation-calculator.html">Depreciation</a></nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M4.5 4.5l1.4 1.4M18.1 18.1l1.4 1.4M2.5 12h2M19.5 12h2M4.5 19.5l1.4-1.4M18.1 5.9l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../index.html#calculators">Calculators</a></li>
+    <li aria-current="page">Auto Loan & Monthly Car Payment Calculator</li>
+  </ol></nav>
+  <header class="page-head">
+    <p class="eyebrow">Free auto calculator</p>
+    <h1>Auto Loan & Monthly Car Payment Calculator</h1>
+    <p class="lead">Find the true monthly payment on a car loan, including down payment, trade-in, sales tax and fees — and see the interest you will pay.</p>
+  </header>
+  <div class="ad-slot" data-slot="top-banner" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="calc-panel" aria-label="Auto Loan & Monthly Car Payment Calculator">
+<form id="loanForm" class="calc-form" novalidate>
+  <fieldset>
+    <legend>Vehicle and financing</legend>
+    <div class="field-row">
+      <div class="field">
+        <label for="price">Vehicle price ($)</label>
+        <input id="price" name="price" type="number" inputmode="decimal" min="0" step="100" value="32000">
+      </div>
+      <div class="field">
+        <label for="down">Down payment ($)</label>
+        <input id="down" name="down" type="number" inputmode="decimal" min="0" step="100" value="4000">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="trade">Trade-in value ($)</label>
+        <input id="trade" name="trade" type="number" inputmode="decimal" min="0" step="100" value="3000">
+      </div>
+      <div class="field">
+        <label for="taxRate">Sales tax (%)</label>
+        <input id="taxRate" name="taxRate" type="number" inputmode="decimal" min="0" max="20" step="0.1" value="6.5">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="fees">Fees, title and registration ($)</label>
+        <input id="fees" name="fees" type="number" inputmode="decimal" min="0" step="25" value="500">
+      </div>
+      <div class="field">
+        <label for="apr">Interest rate (APR %)</label>
+        <input id="apr" name="apr" type="number" inputmode="decimal" min="0" max="35" step="0.1" value="7.9">
+      </div>
+    </div>
+    <div class="field">
+      <label for="term">Loan term</label>
+      <select id="term" name="term">
+        <option value="12">12 months (1 year)</option>
+        <option value="24">24 months (2 years)</option>
+        <option value="36">36 months (3 years)</option>
+        <option value="48">48 months (4 years)</option>
+        <option value="60" selected>60 months (5 years)</option>
+        <option value="66">66 months (5.5 years)</option>
+        <option value="72">72 months (6 years)</option>
+        <option value="84">84 months (7 years)</option>
+      </select>
+    </div>
+    <div class="actions"><button type="reset" class="btn btn-ghost btn-sm">Reset to example</button></div>
+  </fieldset>
+</form>
+<div class="results" aria-live="polite">
+  <p class="result-label">Estimated monthly payment</p>
+  <p class="result-value" id="monthlyPayment">&mdash;</p>
+  <p class="result-sub" id="loanSummary">&mdash;</p>
+  <div class="result-rows">
+    <div class="result-row"><span class="k">Amount financed</span><span class="v" id="financedAmount">&mdash;</span></div>
+    <div class="result-row"><span class="k">Estimated sales tax</span><span class="v" id="salesTaxAmount">&mdash;</span></div>
+    <div class="result-row"><span class="k">Total interest paid</span><span class="v" id="totalInterest">&mdash;</span></div>
+    <div class="result-row"><span class="k">Total of payments</span><span class="v" id="totalPayments">&mdash;</span></div>
+    <div class="result-row"><span class="k">Cash out of pocket (down + payments)</span><span class="v" id="totalOutOfPocket">&mdash;</span></div>
+    <div class="result-row"><span class="k">Loan term and rate</span><span class="v" id="loanTermLabel">&mdash;</span></div>
+  </div>
+  <div class="actions">
+    <button type="button" class="btn btn-primary btn-sm" id="copyLoan">Copy Result</button>
+    <button type="button" class="btn btn-sm" id="shareLoan">Share Link with Values</button>
+  </div>
+  <p class="note"><strong>Assumption:</strong> sales tax is calculated on the price minus the trade-in, and the APR is fixed for the whole term. Dealer documentation fees, optional warranties and local tax rules can change the final contract.</p>
+</div>
+  </section>
+  <div class="ad-slot" data-slot="in-content" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <div class="content-grid">
+    <article class="prose">
+<h2>How to Use This Calculator</h2>
+<p>Enter the negotiated vehicle price rather than the window sticker, then add your down payment and the trade-in value the dealer has offered. Set your local sales tax rate and include any dealer fees, title and registration costs that will be rolled into the loan. Finally, enter the APR from your financing offer and choose a term. The calculator instantly shows the monthly payment, the amount financed, the total interest and the cash you will actually spend, so you can compare a 60-month and a 72-month offer on equal terms.</p>
+
+<h2>Formula &amp; Calculation Method</h2>
+<p>The amount financed starts with the price, adds sales tax and fees, then subtracts the down payment and trade-in. Sales tax is normally calculated on the price minus the trade-in, because the trade-in reduces the taxable purchase price in most US states:</p>
+<span class="formula">sales tax = (price &minus; trade-in) &times; tax rate
+amount financed = price + sales tax + fees &minus; down payment &minus; trade-in</span>
+<p>The monthly payment comes from the standard amortization formula, where r is the monthly interest rate and n is the number of months:</p>
+<span class="formula">r = APR &divide; 12 &divide; 100
+monthly payment = P &times; r &divide; (1 &minus; (1 + r)<sup>&minus;n</sup>)</span>
+<p>Total interest is the total of all payments minus the amount financed. A longer term lowers the monthly payment but usually raises the total interest, which is why the two figures need to be read together.</p>
+
+<h2>Practical Example</h2>
+<p>Suppose the vehicle price is $32,000, you pay $4,000 down, the dealer allows $3,000 for your trade, sales tax is 6.5 percent and fees are $500. Tax is calculated on $29,000, so it comes to $1,885. The amount financed is $27,385. At 7.9 percent APR over 60 months, the payment is about $554 per month. Over the full term you pay roughly $33,234, which includes about $5,849 of interest.</p>
+<p>The same loan over 72 months would lower the payment to roughly $478, but the total interest would rise to about $7,000. That trade-off is the main reason to enter both terms before choosing a contract in the dealership.</p>
+
+<h2>What This Calculator Does Not Include</h2>
+<p>It does not model variable rates, deferred payments, balloon notes, manufacturer subvented rates with rebate trade-offs, gap insurance, extended warranties or state-specific title and registration formulas. It also assumes the APR already includes the lender's fees. Use the result as a comparison tool, then check the truth-in-lending disclosure for the binding numbers.</p>
+    </article>
+    <aside class="sidebar">
+      <div class="side-card">
+        <h2>Related auto calculators</h2>
+        <ul><li><a href="../calculators/lease-vs-buy-calculator.html">Lease vs. Buy Car Calculator</a></li><li><a href="../calculators/car-depreciation-calculator.html">Car Depreciation Calculator</a></li><li><a href="../calculators/fuel-cost-calculator.html">Fuel Cost & Trip Calculator</a></li></ul>
+      </div>
+      <div class="ad-slot" data-slot="sidebar" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+    </aside>
+  </div>
+  <section class="faq" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">Frequently asked questions</h2>
+<details><summary>What is included in the amount financed?</summary><div class="faq-answer"><p>Vehicle price plus sales tax, title, registration and dealer fees, minus the down payment and trade-in value. Optional products such as extended warranties or gap insurance add to it if you roll them into the loan.</p></div></details><details><summary>Does a longer loan term lower my payment?</summary><div class="faq-answer"><p>Yes, the monthly payment falls, but you usually pay more interest overall and stay underwater on the loan longer. Compare total interest and the total of payments, not just the monthly figure.</p></div></details><details><summary>Does a trade-in reduce sales tax?</summary><div class="faq-answer"><p>In most US states, sales tax is calculated on the price minus the trade-in, which is one reason a trade-in can be worth more than its cash offer. Local rules vary, so confirm with your dealer or state revenue office.</p></div></details><details><summary>Should I enter APR or the monthly interest rate?</summary><div class="faq-answer"><p>Enter the APR from the financing offer. The calculator converts it to a monthly rate internally. If you only have a monthly rate, multiply it by 12 to approximate the APR, then check the lender's disclosure.</p></div></details>
+  </section>
+  <div class="ad-slot" data-slot="bottom" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="related" aria-labelledby="relatedTitle">
+    <h2 id="relatedTitle">Related Auto Calculators</h2>
+    <div class="related-grid"><a class="related-card" href="../calculators/lease-vs-buy-calculator.html"><strong>Lease vs. Buy Car Calculator</strong><span>Compare leasing and buying on an honest, equal-term basis.</span></a><a class="related-card" href="../calculators/car-depreciation-calculator.html"><strong>Car Depreciation Calculator</strong><span>See how much value your car loses each year, including mileage.</span></a><a class="related-card" href="../calculators/fuel-cost-calculator.html"><strong>Fuel Cost & Trip Calculator</strong><span>Fuel, mileage and a fair split for any road trip.</span></a></div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+        <p>Independent, browser-based car and auto calculators for drivers in the United States, Canada, the United Kingdom and beyond. No accounts, no data collection from your inputs.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Running costs</h2>
+        <ul>
+          <li><a href="../calculators/fuel-cost-calculator.html">Fuel cost calculator</a></li>
+          <li><a href="../calculators/ev-charging-calculator.html">EV charging cost</a></li>
+          <li><a href="../calculators/car-depreciation-calculator.html">Car depreciation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Buying &amp; ownership</h2>
+        <ul>
+          <li><a href="../calculators/auto-loan-calculator.html">Auto loan payment</a></li>
+          <li><a href="../calculators/lease-vs-buy-calculator.html">Lease vs. buy</a></li>
+          <li><a href="../calculators/tire-size-calculator.html">Tire size comparison</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Performance &amp; engine</h2>
+        <ul>
+          <li><a href="../calculators/quarter-mile-calculator.html">0-60 &amp; quarter mile</a></li>
+          <li><a href="../calculators/engine-displacement-calculator.html">Engine displacement</a></li>
+          <li><a href="../about.html">About</a> · <a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> AutoCalc Hub. Estimates only &mdash; not financial advice.</p>
+      <p><a href="../privacy-policy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-reset>Cookie settings</button></p>
+    </div>
+  </div>
+</footer>
+<div class="cookie-banner" data-cookie-banner hidden role="region" aria-label="Cookie consent">
+  <h2>Cookies and ads</h2>
+  <p>We use local storage to remember your units and theme. With your consent, Google AdSense may also use cookies to show and measure ads. Read our <a href="../privacy-policy.html">Privacy Policy</a> for details.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-cookie-action="accepted">Accept all</button>
+    <button type="button" class="btn btn-sm" data-cookie-action="essential">Essential only</button>
+  </div>
+</div>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/auto-loan.js" defer></script>
+</body>
+</html>

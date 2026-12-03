@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EV Charging Cost Calculator – Gas Savings</title>
+<meta name="description" content="Compare EV charging costs at home and on the road with gasoline spending. Estimate annual and five-year savings in miles or km.">
+<link rel="canonical" href="https://carxab.github.io/1/calculators/ev-charging-calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="AutoCalc Hub">
+<meta name="theme-color" content="#e94f10">
+<meta property="og:site_name" content="AutoCalc Hub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EV Charging Cost Calculator – Gas Savings">
+<meta property="og:description" content="Compare EV charging costs at home and on the road with gasoline spending. Estimate annual and five-year savings in miles or km.">
+<meta property="og:url" content="https://carxab.github.io/1/calculators/ev-charging-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="EV Charging Cost Calculator – Gas Savings">
+<meta name="twitter:description" content="Compare EV charging costs at home and on the road with gasoline spending. Estimate annual and five-year savings in miles or km.">
+<!-- Google Search Console: paste the HTML verification tag here after adding the property. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e94f10'/%3E%3Cpath d='M12 43a20 20 0 1 1 40 0' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 43l11-15' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='43' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('ach-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"EV Charging Cost & Gas Savings Calculator","url":"https://carxab.github.io/1/calculators/ev-charging-calculator.html","description":"Compare EV charging costs at home and on the road with gasoline spending. Estimate annual and five-year savings in miles or km.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"AutoCalc Hub","url":"https://carxab.github.io/1/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://carxab.github.io/1/"},{"@type":"ListItem","position":2,"name":"Auto calculators","item":"https://carxab.github.io/1/#calculators"},{"@type":"ListItem","position":3,"name":"EV Charging Cost & Gas Savings Calculator","item":"https://carxab.github.io/1/calculators/ev-charging-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why separate home and public charging?","acceptedAnswer":{"@type":"Answer","text":"Home electricity is usually much cheaper per kWh than fast charging, so the mix has a large effect. The calculator lets you set the share of miles charged at home and prices both."}},{"@type":"Question","name":"How do I find my EV's efficiency?","acceptedAnswer":{"@type":"Answer","text":"Use the efficiency shown in the car's trip computer over a few weeks, in miles per kWh or km per kWh. EPA estimates are a reasonable starting point, but real numbers vary with weather, speed and heating."}},{"@type":"Question","name":"Does the calculator include charging losses?","acceptedAnswer":{"@type":"Answer","text":"It uses the energy delivered to the battery, not the energy drawn from the wall. Wall-to-battery losses of roughly 5 to 12 percent mean real home charging costs slightly more than the result shows."}},{"@type":"Question","name":"How much can an EV save over five years?","acceptedAnswer":{"@type":"Answer","text":"The calculator multiplies the annual difference by five. For many US drivers the fuel saving is a few thousand dollars, but insurance, tires, registration fees and home charger installation can reduce the net benefit."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="../index.html">All calculators</a><a href="../calculators/fuel-cost-calculator.html">Fuel cost</a><a href="../calculators/auto-loan-calculator.html">Auto loan</a><a href="../calculators/tire-size-calculator.html">Tire size</a><a href="../calculators/car-depreciation-calculator.html">Depreciation</a></nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M4.5 4.5l1.4 1.4M18.1 18.1l1.4 1.4M2.5 12h2M19.5 12h2M4.5 19.5l1.4-1.4M18.1 5.9l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../index.html#calculators">Calculators</a></li>
+    <li aria-current="page">EV Charging Cost & Gas Savings Calculator</li>
+  </ol></nav>
+  <header class="page-head">
+    <p class="eyebrow">Free auto calculator</p>
+    <h1>EV Charging Cost & Gas Savings Calculator</h1>
+    <p class="lead">Compare the yearly cost of charging an electric car at home and in public with the fuel bill of a gasoline car — and see the savings.</p>
+  </header>
+  <div class="ad-slot" data-slot="top-banner" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="calc-panel" aria-label="EV Charging Cost & Gas Savings Calculator">
+<form id="evForm" class="calc-form" novalidate>
+  <fieldset>
+    <legend>Driving and charging</legend>
+    <div class="unit-row">
+      <span class="unit-label">Units</span>
+      <div class="segmented" data-unit-group role="group" aria-label="Measurement system">
+        <button type="button" data-unit="us" aria-pressed="true">US</button>
+        <button type="button" data-unit="metric" aria-pressed="false">Metric</button>
+      </div>
+    </div>
+    <div class="field">
+      <label for="miles" id="milesLabel">Miles driven per year</label>
+      <div class="input-wrap"><input id="miles" name="miles" type="number" inputmode="numeric" min="0" step="500" value="12000"><span class="unit" id="milesUnit">mi</span></div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="efficiency" id="efficiencyLabel">EV efficiency (mi per kWh)</label>
+        <div class="input-wrap"><input id="efficiency" name="efficiency" type="number" inputmode="decimal" min="0.5" step="0.1" value="3.5"><span class="unit" id="efficiencyUnit">mi/kWh</span></div>
+      </div>
+      <div class="field">
+        <label for="homeShare" id="homeShareLabel">Share of charging at home (%)</label>
+        <div class="input-wrap"><input id="homeShare" name="homeShare" type="number" inputmode="numeric" min="0" max="100" step="5" value="80"><span class="unit">%</span></div>
+      </div>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Electricity and gasoline prices</legend>
+    <div class="field-row">
+      <div class="field">
+        <label for="homeRate" id="homeRateLabel">Home electricity ($ per kWh)</label>
+        <div class="input-wrap"><input id="homeRate" name="homeRate" type="number" inputmode="decimal" min="0" step="0.01" value="0.16"><span class="unit" id="homeRateUnit">$/kWh</span></div>
+      </div>
+      <div class="field">
+        <label for="publicRate" id="publicRateLabel">Public charging ($ per kWh)</label>
+        <div class="input-wrap"><input id="publicRate" name="publicRate" type="number" inputmode="decimal" min="0" step="0.01" value="0.45"><span class="unit" id="publicRateUnit">$/kWh</span></div>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="gasMpg" id="gasMpgLabel">Gas car fuel economy (MPG)</label>
+        <div class="input-wrap"><input id="gasMpg" name="gasMpg" type="number" inputmode="decimal" min="1" step="0.1" value="28"><span class="unit" id="gasMpgUnit">MPG</span></div>
+      </div>
+      <div class="field">
+        <label for="gasPrice" id="gasPriceLabel">Gasoline price ($ per gallon)</label>
+        <div class="input-wrap"><input id="gasPrice" name="gasPrice" type="number" inputmode="decimal" min="0" step="0.01" value="3.60"><span class="unit" id="gasPriceUnit">$/gal</span></div>
+      </div>
+    </div>
+    <div class="actions"><button type="reset" class="btn btn-ghost btn-sm">Reset to example</button></div>
+  </fieldset>
+</form>
+<div class="results" aria-live="polite">
+  <p class="result-label">Estimated annual fuel savings</p>
+  <p class="result-value" id="annualSavings">&mdash;</p>
+  <p class="result-sub" id="evSummary">&mdash;</p>
+  <div id="evVerdict" class="verdict"></div>
+  <div class="result-rows">
+    <div class="result-row"><span class="k">EV charging per year</span><span class="v" id="evAnnual">&mdash;</span></div>
+    <div class="result-row"><span class="k">Gasoline per year</span><span class="v" id="gasAnnual">&mdash;</span></div>
+    <div class="result-row"><span class="k">EV cost per mile or km</span><span class="v" id="evPerMile">&mdash;</span></div>
+    <div class="result-row"><span class="k">Gasoline cost per mile or km</span><span class="v" id="gasPerMile">&mdash;</span></div>
+    <div class="result-row"><span class="k">Electricity used</span><span class="v" id="kwhUsed">&mdash;</span></div>
+    <div class="result-row"><span class="k">Home vs public charging</span><span class="v" id="homeSplit">&mdash;</span></div>
+    <div class="result-row"><span class="k">Savings over 5 years</span><span class="v" id="savings5">&mdash;</span></div>
+  </div>
+  <div class="actions">
+    <button type="button" class="btn btn-primary btn-sm" id="copyEv">Copy Result</button>
+    <button type="button" class="btn btn-sm" id="shareEv">Share Link with Values</button>
+  </div>
+  <p class="note"><strong>Assumption:</strong> efficiency is measured at the battery, not at the wall. Home charging loses roughly 5 to 12 percent in the charger and cable, and gasoline prices vary by state, province and season.</p>
+</div>
+  </section>
+  <div class="ad-slot" data-slot="in-content" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <div class="content-grid">
+    <article class="prose">
+<h2>How to Use This Calculator</h2>
+<p>Choose US or Metric, then enter how far you drive in a year. Add your electric car's real efficiency in miles or kilometers per kWh; the trip computer is the best source because it reflects your weather and driving style. Set the share of charging you do at home, then enter your home electricity rate and the price you pay at public fast chargers. Finally, add a comparable gasoline car's fuel economy and the local gas price. The calculator shows the annual cost of each car, the savings and the five-year difference.</p>
+
+<h2>Formula &amp; Calculation Method</h2>
+<p>The electric car uses one kWh for every unit of efficiency, split between home and public charging:</p>
+<span class="formula">kWh per year = annual distance &divide; efficiency
+home cost = kWh &times; home share &times; home rate
+public cost = kWh &times; (1 &minus; home share) &times; public rate</span>
+<p>The gasoline car uses gallons in the US or liters in metric. The US formula divides miles by MPG; the metric formula multiplies kilometers by liters per 100 km and divides by 100:</p>
+<span class="formula">US: gallons = miles &divide; MPG
+Metric: liters = km &times; (L/100 km &divide; 100)
+gas cost = fuel volume &times; price per gallon or liter</span>
+<p>Annual savings are the gas cost minus the EV cost. Multiplying by five gives the five-year figure, before any purchase-price, insurance or maintenance differences.</p>
+
+<h2>Practical Example</h2>
+<p>Driving 12,000 miles a year in an EV that returns 3.5 miles per kWh uses about 3,429 kWh. With 80 percent home charging at 16 cents and 20 percent public charging at 45 cents, the annual cost is about $439 at home plus $309 in public, or roughly $747. A 28 MPG gasoline car on the same mileage uses about 429 gallons; at $3.60 per gallon that is about $1,543.</p>
+<p>The estimated saving is about $796 per year, or $66 per month, and about $3,980 over five years. If most charging happened in public at 45 cents, the EV cost would rise to roughly $1,543 and the advantage would disappear, which is why the home-charging share matters so much.</p>
+
+<h2>What This Comparison Leaves Out</h2>
+<p>It does not include the cost of installing a home charger, differences in purchase price, insurance, registration fees, tire wear or maintenance. Some regions add electricity taxes and time-of-use rates. Use the annual fuel difference as one input into the total cost of ownership, not as the whole answer.</p>
+    </article>
+    <aside class="sidebar">
+      <div class="side-card">
+        <h2>Related auto calculators</h2>
+        <ul><li><a href="../calculators/fuel-cost-calculator.html">Fuel Cost & Trip Calculator</a></li><li><a href="../calculators/car-depreciation-calculator.html">Car Depreciation Calculator</a></li><li><a href="../calculators/auto-loan-calculator.html">Auto Loan & Monthly Car Payment Calculator</a></li></ul>
+      </div>
+      <div class="ad-slot" data-slot="sidebar" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+    </aside>
+  </div>
+  <section class="faq" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">Frequently asked questions</h2>
+<details><summary>Why separate home and public charging?</summary><div class="faq-answer"><p>Home electricity is usually much cheaper per kWh than fast charging, so the mix has a large effect. The calculator lets you set the share of miles charged at home and prices both.</p></div></details><details><summary>How do I find my EV's efficiency?</summary><div class="faq-answer"><p>Use the efficiency shown in the car's trip computer over a few weeks, in miles per kWh or km per kWh. EPA estimates are a reasonable starting point, but real numbers vary with weather, speed and heating.</p></div></details><details><summary>Does the calculator include charging losses?</summary><div class="faq-answer"><p>It uses the energy delivered to the battery, not the energy drawn from the wall. Wall-to-battery losses of roughly 5 to 12 percent mean real home charging costs slightly more than the result shows.</p></div></details><details><summary>How much can an EV save over five years?</summary><div class="faq-answer"><p>The calculator multiplies the annual difference by five. For many US drivers the fuel saving is a few thousand dollars, but insurance, tires, registration fees and home charger installation can reduce the net benefit.</p></div></details>
+  </section>
+  <div class="ad-slot" data-slot="bottom" aria-hidden="true"><!-- INSERT GOOGLE ADSENSE CODE HERE --></div>
+  <section class="related" aria-labelledby="relatedTitle">
+    <h2 id="relatedTitle">Related Auto Calculators</h2>
+    <div class="related-grid"><a class="related-card" href="../calculators/fuel-cost-calculator.html"><strong>Fuel Cost & Trip Calculator</strong><span>Fuel, mileage and a fair split for any road trip.</span></a><a class="related-card" href="../calculators/car-depreciation-calculator.html"><strong>Car Depreciation Calculator</strong><span>See how much value your car loses each year, including mileage.</span></a><a class="related-card" href="../calculators/auto-loan-calculator.html"><strong>Auto Loan & Monthly Car Payment Calculator</strong><span>Turn a sticker price into a real monthly payment and interest total.</span></a></div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AutoCalc Hub home"><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><path d='M4.5 23.5a11.5 11.5 0 1 1 23 0' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><path d='M16 23.5l7.5-9.5' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round'/><circle cx='16' cy='23.5' r='2.7' fill='currentColor'/></svg><span>AutoCalc<em>Hub</em></span></a>
+        <p>Independent, browser-based car and auto calculators for drivers in the United States, Canada, the United Kingdom and beyond. No accounts, no data collection from your inputs.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Running costs</h2>
+        <ul>
+          <li><a href="../calculators/fuel-cost-calculator.html">Fuel cost calculator</a></li>
+          <li><a href="../calculators/ev-charging-calculator.html">EV charging cost</a></li>
+          <li><a href="../calculators/car-depreciation-calculator.html">Car depreciation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Buying &amp; ownership</h2>
+        <ul>
+          <li><a href="../calculators/auto-loan-calculator.html">Auto loan payment</a></li>
+          <li><a href="../calculators/lease-vs-buy-calculator.html">Lease vs. buy</a></li>
+          <li><a href="../calculators/tire-size-calculator.html">Tire size comparison</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Performance &amp; engine</h2>
+        <ul>
+          <li><a href="../calculators/quarter-mile-calculator.html">0-60 &amp; quarter mile</a></li>
+          <li><a href="../calculators/engine-displacement-calculator.html">Engine displacement</a></li>
+          <li><a href="../about.html">About</a> · <a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> AutoCalc Hub. Estimates only &mdash; not financial advice.</p>
+      <p><a href="../privacy-policy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-reset>Cookie settings</button></p>
+    </div>
+  </div>
+</footer>
+<div class="cookie-banner" data-cookie-banner hidden role="region" aria-label="Cookie consent">
+  <h2>Cookies and ads</h2>
+  <p>We use local storage to remember your units and theme. With your consent, Google AdSense may also use cookies to show and measure ads. Read our <a href="../privacy-policy.html">Privacy Policy</a> for details.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-primary btn-sm" data-cookie-action="accepted">Accept all</button>
+    <button type="button" class="btn btn-sm" data-cookie-action="essential">Essential only</button>
+  </div>
+</div>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/ev-charging.js" defer></script>
+</body>
+</html>

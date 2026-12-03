@@ -1,0 +1,7 @@
+# ads.txt for AutoCalc Hub
+# After Google AdSense approves this site, copy the exact seller line from
+# AdSense -> Sites -> ads.txt (it looks like the commented example below).
+# Replace this file's contents with that single line and remove these comments.
+#
+# Example format only (replace the publisher ID with your own):
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
