@@ -680,6 +680,11 @@ tbody tr:nth-child(even) { background: color-mix(in srgb, var(--surface-2) 55%, 
 
 .chart { margin: 1rem 0 0; }
 .chart svg { width: 100%; height: auto; overflow: visible; }
+
+/* Reserve the plot area before the script draws it so inserting the chart
+   never pushes the result rows down (layout shift). */
+#depChart { aspect-ratio: 340 / 280; }
+@media (min-width: 1000px) { #depChart { aspect-ratio: 640 / 310; } }
 .chart-grid { stroke: var(--border); stroke-width: 1; }
 .chart-axis { fill: var(--muted); font-size: 13px; }
 .chart-line { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
@@ -688,8 +693,12 @@ tbody tr:nth-child(even) { background: color-mix(in srgb, var(--surface-2) 55%, 
 .chart-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font-size: 0.78rem; color: var(--muted); margin-top: 0.4rem; }
 .chart-legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--accent); margin-right: 0.4rem; }
 
-.wheel-diagram { margin: 0.9rem 0 0; padding: 0.5rem 0; }
+.wheel-diagram { margin: 0.9rem 0 0; }
 .wheel-diagram svg { width: 100%; height: auto; }
+
+/* Same idea for the tire diagram: hold its space until the SVG arrives. */
+#wheelDiagram { aspect-ratio: 320 / 420; }
+@media (min-width: 1050px) { #wheelDiagram { aspect-ratio: 640 / 260; } }
 .wheel-label { fill: var(--text); font-size: 14px; font-weight: 700; }
 .wheel-sub { fill: var(--muted); font-size: 13px; }
 .wheel-rim { fill: none; stroke: var(--border-strong); stroke-width: 6; }

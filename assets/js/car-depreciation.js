@@ -113,7 +113,7 @@
       }
     });
 
-    svg += '</svg><div class="chart-legend"><span>Estimated resale value</span></div>';
+    svg += '</svg>';
     holder.innerHTML = svg;
   }
 
