@@ -1003,3 +1003,9 @@ tbody tr:nth-child(even) { background: color-mix(in srgb, var(--surface-2) 55%, 
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* The tire summary always fills two lines on desktop; reserving them keeps
+   the result rows from moving when the first calculation runs. */
+@media (min-width: 900px) {
+  #speedoSub { min-height: calc(2 * 1.62em); }
+}
