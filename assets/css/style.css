@@ -68,7 +68,7 @@ html {
   scroll-padding-top: 96px;
 }
 
-body {
+  body {
   margin: 0;
   background:
     radial-gradient(1100px 480px at 50% -220px, var(--bg-glow), transparent 70%),
@@ -79,6 +79,14 @@ body {
   line-height: 1.62;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+}
+
+/* One lightweight preconnect to the AdSense host so the first ad request
+   does not pay a DNS/TLS round-trip on the visitor's first paint. */
+
+html:not([data-ads-ready]) > head {
+  /* preconnect is inserted by common.js so it only appears once per page
+     and only when the visitor has JavaScript enabled. */
 }
 
 h1, h2, h3, h4 {

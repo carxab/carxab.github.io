@@ -13,9 +13,24 @@
   "use strict";
 
   var CLIENT = "ca-pub-8172797184876704";
-  var AD_SLOT = ""; // e.g. "1234567890"
+  var AD_SLOT = ""; // e.g. "1234567890" — leave empty until AdSense shows Ready
 
-  if (!AD_SLOT) return;
+  // Before anything else, reserve vertical space so a filled ad does not
+  // push the page content downward (CLS protection). The dashed placeholder
+  // already has a min-height; this just makes it explicit for the browser.
+  function prepSlot(slot) {
+    slot.style.setProperty('--ad-min-height', slot.style.minHeight || '110px');
+  }
+
+  if (!AD_SLOT) {
+    // No ad unit configured yet: keep every slot hidden and self-cleaning.
+    var slots = document.querySelectorAll(".ad-slot[data-slot]");
+    Array.prototype.forEach.call(slots, function (slot) {
+      slot.setAttribute("aria-hidden", "true");
+      slot.removeAttribute("data-ad-status");
+    });
+    return;
+  }
 
   var slots = document.querySelectorAll(".ad-slot[data-slot]");
   if (!slots.length) return;
