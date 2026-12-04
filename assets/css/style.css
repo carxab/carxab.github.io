@@ -721,7 +721,14 @@ tbody tr:nth-child(even) { background: color-mix(in srgb, var(--surface-2) 55%, 
   overflow: hidden;
   text-align: center;
 }
-.ad-slot:not(:empty) { display: grid; }
+.ad-slot:not(:empty) {
+  display: grid;
+  align-content: start;
+  padding: 0.35rem;
+  border-style: solid;
+  border-color: var(--border);
+  background: transparent;
+}
 .ad-slot[data-slot="sidebar"],
 .ad-slot[data-slot="bottom"] { min-height: 260px; }
 .ad-slot > ins { display: block; width: 100%; }
